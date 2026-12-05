@@ -10,4 +10,8 @@
 	(lib (name "TPS566238RQFR") (type "KiCad") (uri "${KIPRJMOD}/Symbols/TPS566238RQFR.kicad_sym") (options "") (descr ""))
 	(lib (name "TPS37A543222DSKRQ1") (type "KiCad") (uri "${KIPRJMOD}/Symbols/TPS37A543222DSKRQ1.kicad_sym") (options "") (descr ""))
 	(lib (name "TPS259480AYWPR") (type "KiCad") (uri "${KIPRJMOD}/Symbols/TPS259480AYWPR.kicad_sym") (options "") (descr ""))
+	(lib (name "TPS259482LYWPR") (type "KiCad") (uri "${KIPRJMOD}/Symbols/TPS259482LYWPR.kicad_sym") (options "") (descr "TI TPS259482L eFuse"))
+	(lib (name "TPS22965DSGR") (type "KiCad") (uri "${KIPRJMOD}/Symbols/TPS22965DSGR.kicad_sym") (options "") (descr "TI TPS22965 load switch"))
+	(lib (name "XB3-C-G4-UT-001") (type "KiCad") (uri "${KIPRJMOD}/Symbols/XB3-C-G4-UT-001.kicad_sym") (options "") (descr "Digi XBee 3 Cellular"))
+	(lib (name "SIM_Card_Shielded_CD") (type "KiCad") (uri "${KIPRJMOD}/Symbols/SIM_Card_Shielded_CD.kicad_sym") (options "") (descr "KiCad SIM_Card_Shielded + card-detect pin"))
 )

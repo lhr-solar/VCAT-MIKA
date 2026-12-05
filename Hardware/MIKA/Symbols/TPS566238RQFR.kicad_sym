@@ -9,7 +9,7 @@
     (property "Footprint" "TPS566238RQFR" (at 26.67 -94.92 0)
       (effects (font (size 1.27 1.27)) (justify left top) hide)
     )
-    (property "Datasheet" "https://www.ti.com/lit/ds/symlink/tps566238.pdf?ts=1674445033157&ref_url=https%253A%252F%252Fwww.ti.com%252Fproduct%252FTPS566238%252Fpart-details%252FTPS566238RQFR" (at 26.67 -194.92 0)
+    (property "Datasheet" "https://www.mouser.com/ProductDetail/Texas-Instruments/TPS566238RQFR" (at 26.67 -194.92 0)
       (effects (font (size 1.27 1.27)) (justify left top) hide)
     )
     (property "ki_description" "Switching Voltage Regulators 3-V to 18-V input, 6-A synchronous step-down regulator with forced continuous conduction mode 9-VQFN-HR -40 to 125" (at 26.67 -294.92 0)

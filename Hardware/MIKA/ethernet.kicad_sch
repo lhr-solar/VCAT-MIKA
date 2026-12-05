@@ -2572,14 +2572,6 @@
 		(color 0 0 0 0)
 		(uuid "f19c4ff5-476a-486e-b79f-c600a3525de0")
 	)
-	(no_connect
-		(at 109.22 44.45)
-		(uuid "089b88fa-5baa-431c-989c-ceacaa2290cf")
-	)
-	(no_connect
-		(at 109.22 52.07)
-		(uuid "c6f2336a-2eda-4bdc-ba0a-857533a2f59a")
-	)
 	(bus_entry
 		(at 99.06 44.45)
 		(size 2.54 2.54)
@@ -2746,6 +2738,16 @@
 	)
 	(wire
 		(pts
+			(xy 101.6 52.07) (xy 109.22 52.07)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4ae3036a-2a95-40b9-a0df-29790ef80a7e")
+	)
+	(wire
+		(pts
 			(xy 101.6 46.99) (xy 109.22 46.99)
 		)
 		(stroke
@@ -2783,6 +2785,16 @@
 			(type default)
 		)
 		(uuid "531c51fa-6e00-4d46-864f-58ab5b1a0a7d")
+	)
+	(wire
+		(pts
+			(xy 127 71.12) (xy 127 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "54ebce79-47cf-49c0-ae6e-a7904b7a25b8")
 	)
 	(wire
 		(pts
@@ -2856,6 +2868,16 @@
 	)
 	(wire
 		(pts
+			(xy 101.6 44.45) (xy 109.22 44.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b2f1d1ff-508d-4993-87cb-e3164cb95f07")
+	)
+	(wire
+		(pts
 			(xy 137.16 60.96) (xy 139.7 60.96)
 		)
 		(stroke
@@ -2913,6 +2935,16 @@
 			(type default)
 		)
 		(uuid "cb652e7a-b0ae-4d99-bfa4-d920a50497e5")
+	)
+	(wire
+		(pts
+			(xy 127 62.23) (xy 127 63.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d59e75b5-9d15-4923-a26b-4a1d8e1092b3")
 	)
 	(wire
 		(pts
@@ -2974,6 +3006,16 @@
 		)
 		(uuid "11072218-b3e7-42d2-b345-609868bc79b7")
 	)
+	(label "CT"
+		(at 127 62.23 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "1a096710-2cb4-4ea6-9167-7da631f0fb2b")
+	)
 	(label "LEDG"
 		(at 106.68 62.23 180)
 		(effects
@@ -2993,6 +3035,26 @@
 			(justify left bottom)
 		)
 		(uuid "49c2e456-ed69-4ee0-ac07-346288533636")
+	)
+	(label "CT"
+		(at 101.6 44.45 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "734ad1f5-045d-40c5-a66f-26df0a9ba574")
+	)
+	(label "CT"
+		(at 101.6 52.07 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "7835cf1d-c712-4856-a84a-349c94ecda25")
 	)
 	(label "P0_P"
 		(at 101.6 41.91 0)
@@ -3102,6 +3164,17 @@
 		)
 		(uuid "77dbe794-19b3-4abc-afd2-af0600c58488")
 	)
+	(hierarchical_label "GND"
+		(shape bidirectional)
+		(at 127 73.66 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "811872de-e089-4218-a5f1-4903ea5441c2")
+	)
 	(hierarchical_label "+3.3V"
 		(shape input)
 		(at 168.91 41.91 0)
@@ -3114,6 +3187,109 @@
 		(uuid "9bd637eb-4099-42fe-a98e-3cc9db1dcd08")
 	)
 	(symbol
+		(lib_id "Device:C")
+		(at 127 67.31 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "074b5d3a-b8fb-4410-9590-8736662254aa")
+		(property "Reference" "C42"
+			(at 127 64.77 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "4.7n"
+			(at 127 69.85 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
+			(at 127.9652 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8628280579997511680"
+			(at 127 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "4.7nF 50V X7R 0603 MLCC"
+			(at 127 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "P/N" "CC0603KRX7R9BB472"
+			(at 127 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC P/N" "C106218"
+			(at 127 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ce2748b6-8874-456b-acdc-b4b2bfa627e5")
+		)
+		(pin "2"
+			(uuid "3ad24f55-7e46-4b70-b4d0-199585cbf8c5")
+		)
+		(instances
+			(project "MIKA"
+				(path "/66ea9e27-3ca5-4edd-a0db-1f3995e73e78/c2d6fcaf-19aa-4c33-838f-5e0ce95c1959/735344d6-c3ef-403c-9e8c-4704de9e492d"
+					(reference "C42")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:R")
 		(at 162.56 41.91 90)
 		(unit 1)
@@ -3124,7 +3300,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "66020c69-9af1-439b-8ae9-24013ad99dc4")
-		(property "Reference" "R55"
+		(property "Reference" "R45"
 			(at 163.83 39.37 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3145,7 +3321,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
 			(at 162.56 43.688 90)
 			(hide yes)
 			(show_name no)
@@ -3156,7 +3332,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8579706265439817728"
 			(at 162.56 41.91 0)
 			(hide yes)
 			(show_name no)
@@ -3167,7 +3343,29 @@
 				)
 			)
 		)
-		(property "Description" "Resistor"
+		(property "Description" "470 Ohm ±1% 0603 resistor"
+			(at 162.56 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "P/N" "0603WAF4700T5E"
+			(at 162.56 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC P/N" "C23179"
 			(at 162.56 41.91 0)
 			(hide yes)
 			(show_name no)
@@ -3187,7 +3385,7 @@
 		(instances
 			(project "MIKA"
 				(path "/66ea9e27-3ca5-4edd-a0db-1f3995e73e78/c2d6fcaf-19aa-4c33-838f-5e0ce95c1959/735344d6-c3ef-403c-9e8c-4704de9e492d"
-					(reference "R55")
+					(reference "R45")
 					(unit 1)
 				)
 			)
@@ -3204,7 +3402,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ad90ee4c-b59f-4482-b84a-cfc6580c04c9")
-		(property "Reference" "R54"
+		(property "Reference" "R44"
 			(at 138.43 67.31 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3226,7 +3424,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
 			(at 134.112 66.04 90)
 			(hide yes)
 			(show_name no)
@@ -3237,7 +3435,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8579706152755920896"
 			(at 135.89 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -3248,7 +3446,29 @@
 				)
 			)
 		)
-		(property "Description" "Resistor"
+		(property "Description" "1M Ohm ±1% 0603 resistor"
+			(at 135.89 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "P/N" "0603WAF1004T5E"
+			(at 135.89 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC P/N" "C22935"
 			(at 135.89 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -3268,7 +3488,7 @@
 		(instances
 			(project "MIKA"
 				(path "/66ea9e27-3ca5-4edd-a0db-1f3995e73e78/c2d6fcaf-19aa-4c33-838f-5e0ce95c1959/735344d6-c3ef-403c-9e8c-4704de9e492d"
-					(reference "R54")
+					(reference "R44")
 					(unit 1)
 				)
 			)
@@ -3285,7 +3505,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b3b3e003-8dc2-402a-b99d-60ea0ac8ab51")
-		(property "Reference" "R56"
+		(property "Reference" "R46"
 			(at 163.83 49.53 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3306,7 +3526,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
 			(at 162.56 53.848 90)
 			(hide yes)
 			(show_name no)
@@ -3317,7 +3537,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8579706265439817728"
 			(at 162.56 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -3328,7 +3548,29 @@
 				)
 			)
 		)
-		(property "Description" "Resistor"
+		(property "Description" "470 Ohm ±1% 0603 resistor"
+			(at 162.56 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "P/N" "0603WAF4700T5E"
+			(at 162.56 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC P/N" "C23179"
 			(at 162.56 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -3348,7 +3590,7 @@
 		(instances
 			(project "MIKA"
 				(path "/66ea9e27-3ca5-4edd-a0db-1f3995e73e78/c2d6fcaf-19aa-4c33-838f-5e0ce95c1959/735344d6-c3ef-403c-9e8c-4704de9e492d"
-					(reference "R56")
+					(reference "R46")
 					(unit 1)
 				)
 			)
@@ -3366,7 +3608,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b57eb6dc-8601-44ec-a3b0-1471e69a91d3")
-		(property "Reference" "J16"
+		(property "Reference" "J11"
 			(at 130.81 35.56 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3397,7 +3639,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://productfinder.pulseeng.com/doc_type/WEB301/doc_num/JXD6-0001NL/doc_part/JXD6-0001NL.pdf"
+		(property "Datasheet" "https://www.mouser.com/datasheet/3/508/1/JXD6_0001NL.pdf"
 			(at 129.54 33.02 0)
 			(hide yes)
 			(show_name no)
@@ -3409,7 +3651,40 @@
 				(justify top)
 			)
 		)
-		(property "Description" "LAN Transformer Jack, RJ45, 10/100 BaseT"
+		(property "Description" "Pulse RJ45 MagJack 10/100 with LEDs"
+			(at 129.54 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "P/N" "JXD6-0001NL"
+			(at 129.54 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC P/N" "C5359047"
+			(at 129.54 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser P/N" "673-JXD6-0001NL"
 			(at 129.54 49.53 0)
 			(hide yes)
 			(show_name no)
@@ -3456,7 +3731,7 @@
 		(instances
 			(project "MIKA"
 				(path "/66ea9e27-3ca5-4edd-a0db-1f3995e73e78/c2d6fcaf-19aa-4c33-838f-5e0ce95c1959/735344d6-c3ef-403c-9e8c-4704de9e492d"
-					(reference "J16")
+					(reference "J11")
 					(unit 1)
 				)
 			)
@@ -3473,7 +3748,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b736c6b2-f7e7-4399-9fa8-d192b1ab5584")
-		(property "Reference" "C51"
+		(property "Reference" "C43"
 			(at 143.51 63.5 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3495,7 +3770,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
 			(at 144.4752 69.85 0)
 			(hide yes)
 			(show_name no)
@@ -3506,7 +3781,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8628280579997511680"
 			(at 143.51 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -3517,7 +3792,29 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
+		(property "Description" "4.7nF 50V X7R 0603 MLCC"
+			(at 143.51 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "P/N" "CC0603KRX7R9BB472"
+			(at 143.51 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC P/N" "C106218"
 			(at 143.51 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -3537,7 +3834,7 @@
 		(instances
 			(project "MIKA"
 				(path "/66ea9e27-3ca5-4edd-a0db-1f3995e73e78/c2d6fcaf-19aa-4c33-838f-5e0ce95c1959/735344d6-c3ef-403c-9e8c-4704de9e492d"
-					(reference "C51")
+					(reference "C43")
 					(unit 1)
 				)
 			)
@@ -3555,7 +3852,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "da156661-128a-4646-8526-d31bb652c104")
-		(property "Reference" "U11"
+		(property "Reference" "U9"
 			(at 54.61 36.83 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3600,7 +3897,29 @@
 				(justify left)
 			)
 		)
-		(property "Description" "4-Channel ESD Protection for Super-Speed USB 3.0 Interface, USON-10"
+		(property "Description" "TI 4-ch 5.5V ESD array, USON-10"
+			(at 54.61 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "P/N" "TPD4E05U06DQAR"
+			(at 54.61 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC P/N" "C138714"
 			(at 54.61 49.53 0)
 			(hide yes)
 			(show_name no)
@@ -3644,7 +3963,7 @@
 		(instances
 			(project "MIKA"
 				(path "/66ea9e27-3ca5-4edd-a0db-1f3995e73e78/c2d6fcaf-19aa-4c33-838f-5e0ce95c1959/735344d6-c3ef-403c-9e8c-4704de9e492d"
-					(reference "U11")
+					(reference "U9")
 					(unit 1)
 				)
 			)

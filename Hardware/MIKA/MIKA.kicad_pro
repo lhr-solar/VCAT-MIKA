@@ -69,7 +69,13 @@
           "thermal_relief_spoke_width": 0.5
         }
       },
-      "diff_pair_dimensions": [],
+      "diff_pair_dimensions": [
+        {
+          "gap": 0.0,
+          "via_gap": 0.0,
+          "width": 0.0
+        }
+      ],
       "drc_exclusions": [],
       "meta": {
         "version": 2
@@ -203,7 +209,15 @@
           "td_width_to_size_filter_ratio": 0.9
         }
       ],
-      "track_widths": [],
+      "track_widths": [
+        0.0,
+        0.2,
+        0.25,
+        0.3,
+        0.35,
+        0.5,
+        0.7
+      ],
       "tuning_pattern_settings": {
         "diff_pair_defaults": {
           "corner_radius_percentage": 80,
@@ -230,7 +244,12 @@
           "spacing": 0.6
         }
       },
-      "via_dimensions": [],
+      "via_dimensions": [
+        {
+          "diameter": 0.0,
+          "drill": 0.0
+        }
+      ],
       "zones_allow_external_fillets": false
     },
     "ipc2581": {
@@ -465,7 +484,7 @@
       "no_connect_connected": "warning",
       "no_connect_dangling": "warning",
       "pin_not_connected": "error",
-      "pin_not_driven": "error",
+      "pin_not_driven": "ignore",
       "pin_to_pin": "ignore",
       "power_pin_not_driven": "ignore",
       "same_local_global_label": "warning",
@@ -574,49 +593,181 @@
           "group_by": true,
           "label": "DNP",
           "name": "${DNP}",
-          "show": true
+          "show": false
         },
         {
           "group_by": true,
           "label": "Exclude from BOM",
           "name": "${EXCLUDE_FROM_BOM}",
-          "show": true
+          "show": false
         },
         {
           "group_by": true,
           "label": "Exclude from Board",
           "name": "${EXCLUDE_FROM_BOARD}",
-          "show": true
+          "show": false
         },
         {
           "group_by": true,
           "label": "Exclude from Simulation",
           "name": "${EXCLUDE_FROM_SIM}",
-          "show": true
+          "show": false
         },
         {
           "group_by": true,
           "label": "Exclude from Position Files",
           "name": "${EXCLUDE_FROM_POS_FILES}",
-          "show": true
+          "show": false
         },
         {
           "group_by": true,
           "label": "Footprint",
           "name": "Footprint",
-          "show": true
+          "show": false
         },
         {
           "group_by": false,
           "label": "Datasheet",
           "name": "Datasheet",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Field5",
+          "name": "Field5",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Field6",
+          "name": "Field6",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Field7",
+          "name": "Field7",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Height",
+          "name": "Height",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "JLC",
+          "name": "JLC",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "LCSC P/N",
+          "name": "LCSC P/N",
           "show": true
+        },
+        {
+          "group_by": false,
+          "label": "Manufactuerer",
+          "name": "Manufactuerer",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Manufacturer_Name",
+          "name": "Manufacturer_Name",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Manufacturer_Part_Number",
+          "name": "Manufacturer_Part_Number",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Mouser P/N",
+          "name": "Mouser P/N",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Mouser Part Number",
+          "name": "Mouser Part Number",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Mouser Price/Stock",
+          "name": "Mouser Price/Stock",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Old LCSC P/N",
+          "name": "Old LCSC P/N",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Old P/N",
+          "name": "Old P/N",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "P/N",
+          "name": "P/N",
+          "show": true
+        },
+        {
+          "group_by": false,
+          "label": "Part Description",
+          "name": "Part Description",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Sim.Pins",
+          "name": "Sim.Pins",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Field4",
+          "name": "Field4",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Description",
+          "name": "Description",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Datasheet Embed",
+          "name": "Datasheet Embed",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "#",
+          "name": "${ITEM_NUMBER}",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Data",
+          "name": "Data",
+          "show": false
         }
       ],
       "filter_string": "",
       "group_symbols": true,
       "include_excluded_from_bom": true,
-      "name": "Default Editing",
+      "name": "",
       "sort_asc": true,
       "sort_field": "Reference"
     },
@@ -667,6 +818,26 @@
         "SPI_MOSI",
         "SPI_SCK"
       ],
+      "M2_CTRL_SIG": [
+        "M2_DET",
+        "Adam_BOOM_md",
+        "GNSS_DISABLE"
+      ],
+      "M2_PCIE": [
+        "PE_RST",
+        "PE_CLKREQ",
+        "PE_WAKE",
+        "PE_TX+",
+        "PE_TX-",
+        "PE_RX+",
+        "PE_RX-",
+        "PE_CLK+",
+        "PE_CLK-"
+      ],
+      "M2_USB": [
+        "M2_USB2.0_D+",
+        "M2_USB2.0_D-"
+      ],
       "TelemCAN_SPI": [
         "T_SCLK",
         "T_SDI",
@@ -688,6 +859,14 @@
       "USB_DB": [
         "CC1",
         "CC2"
+      ],
+      "XB_SIG": [
+        "XB_DOUT",
+        "XB_DIN",
+        "XB_RTS",
+        "XB_CTS",
+        "XB_RESET",
+        "XB_DTR"
       ]
     },
     "connection_grid_size": 50.0,
@@ -730,7 +909,7 @@
         "uuid": "66ea9e27-3ca5-4edd-a0db-1f3995e73e78"
       }
     ],
-    "used_designators": "#PWR1-20,D1-23,R1-60,#FLG1-5,IC1-6,J1-16,C1-73,FB1-2,F1-6,JP1-6,L1,Module1,Q1-2,SW1-2,TP1-6,TP_3.3V1,U1-16,Y1-2",
+    "used_designators": "#PWR1-30,D1-39,R1-84,#FLG1-7,IC1-10,J1-19,C1-123,FB1-2,F1-6,JP1-19,L1-3,Module1,Q1-4,SW1-2,TP1-7,TP_3.3V1,U1-17,Y1-2,H1-6",
     "variants": []
   },
   "sheets": [
@@ -756,7 +935,7 @@
     ],
     [
       "b25c6fa0-ff35-478e-9151-e00f6f5c12b7",
-      "Power_Mux"
+      "5V Ideal Diode OR"
     ],
     [
       "3f5a2378-824e-4d57-b993-b5aef3a6a435",
@@ -795,8 +974,48 @@
       "SPI <-> TelemCAN"
     ],
     [
-      "b2c21813-b812-4bb6-9e47-102214e85f0b",
-      "IMUs"
+      "a9e98b85-b433-44f2-af3c-829da7755d80",
+      "CAN_Transceiver"
+    ],
+    [
+      "6c731b60-a9ec-4faf-b086-3b60cc4316d6",
+      "12V Supervisor"
+    ],
+    [
+      "a9e98b85-b433-44f2-af3c-829da7755d80",
+      "CAN_Transceiver"
+    ],
+    [
+      "65b137d5-cbb2-4fd2-bfe0-6a8d3f30132e",
+      "12V -> 5V DAQ"
+    ],
+    [
+      "7c1e2f4a-3b9d-4e61-9a3f-2d8b5c0e9a71",
+      "Radio Power"
+    ],
+    [
+      "ec240e66-f260-43a2-a041-7a6e038eaebe",
+      "M.2 Cellular Modem + SIM"
+    ],
+    [
+      "3004959f-23e7-41b5-ad5f-ccf43d6b627f",
+      "Xbee LTE Modem"
+    ],
+    [
+      "4ba93fc7-4d4e-4ed1-861e-c77b0dd34d90",
+      "USB-C_Connector Xbee"
+    ],
+    [
+      "c3d8dd55-6075-4efd-a103-4dc0bc717cf1",
+      "SMA Antenna"
+    ],
+    [
+      "9cd2b994-9b06-4cd2-99e5-380d6411e7b6",
+      "M2_USB-C_Connector"
+    ],
+    [
+      "bf51582f-40f1-4025-8d01-d30edc609a9b",
+      "12V Supervisor1"
     ]
   ],
   "text_variables": {},

@@ -1562,7 +1562,7 @@
 	)
 	(text "4.84ms = 75us + 220nF * 6.5V/300uA\n6.5V recommended on datasheet\n4.84ms power up delay"
 		(exclude_from_sim no)
-		(at 32.258 108.966 0)
+		(at 31.75 109.22 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1572,7 +1572,7 @@
 	)
 	(text "Output of Python Calulations for Resistor Values"
 		(exclude_from_sim no)
-		(at 173.736 63.754 0)
+		(at 173.99 63.5 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1582,7 +1582,7 @@
 	)
 	(text "Kell Harpole"
 		(exclude_from_sim no)
-		(at 96.52 106.172 0)
+		(at 96.52 106.68 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1592,7 +1592,7 @@
 	)
 	(text "Supp Battery Range:\n10V-14.7V"
 		(exclude_from_sim no)
-		(at 23.622 40.132 0)
+		(at 24.13 40.64 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5262,7 +5262,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "03fbb6c3-15d6-4535-82c3-c84cadec759c")
-		(property "Reference" "D7"
+		(property "Reference" "D8"
 			(at 40.64 82.296 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5306,7 +5306,7 @@
 				)
 			)
 		)
-		(property "Description" "Zener diode"
+		(property "Description" "56V 1W Zener diode SMAF"
 			(at 43.18 83.82 0)
 			(hide yes)
 			(show_name no)
@@ -5317,7 +5317,7 @@
 				)
 			)
 		)
-		(property "P/N" "SMAF4758A"
+		(property "P/N" "1SMAF4758A"
 			(at 43.18 83.82 0)
 			(hide yes)
 			(show_name no)
@@ -5348,7 +5348,7 @@
 		(instances
 			(project "MIKA"
 				(path "/66ea9e27-3ca5-4edd-a0db-1f3995e73e78/63cc9483-26fc-4cfe-88b4-a1a939222ea3/59f3a675-0ec5-407b-bb19-7d9a2c9c96aa"
-					(reference "D7")
+					(reference "D8")
 					(unit 1)
 				)
 			)
@@ -5373,7 +5373,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "042b9804-47b9-407a-87bf-5006a6aed699")
-		(property "Reference" "C8"
+		(property "Reference" "C5"
 			(at 57.785 80.0099 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5406,7 +5406,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8755242273678336000"
 			(at 54.61 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -5417,7 +5417,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
+		(property "Description" "220nF 50V X7R 0603 MLCC"
 			(at 54.61 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -5459,7 +5459,7 @@
 		(instances
 			(project "MIKA"
 				(path "/66ea9e27-3ca5-4edd-a0db-1f3995e73e78/63cc9483-26fc-4cfe-88b4-a1a939222ea3/59f3a675-0ec5-407b-bb19-7d9a2c9c96aa"
-					(reference "C8")
+					(reference "C5")
 					(unit 1)
 				)
 			)
@@ -5482,7 +5482,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "199aa610-9666-48a9-b1cc-4d7400331b7d")
-		(property "Reference" "D6"
+		(property "Reference" "D7"
 			(at 22.606 49.276 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5526,7 +5526,7 @@
 				)
 			)
 		)
-		(property "Description" "TVS diode"
+		(property "Description" "15V bidirectional TVS 600W SMB"
 			(at 26.67 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -5548,7 +5548,7 @@
 				)
 			)
 		)
-		(property "LCSC P/N" "C669039"
+		(property "LCSC P/N" "C169449"
 			(at 26.67 50.8 90)
 			(hide yes)
 			(show_name no)
@@ -5568,7 +5568,7 @@
 		(instances
 			(project "MIKA"
 				(path "/66ea9e27-3ca5-4edd-a0db-1f3995e73e78/63cc9483-26fc-4cfe-88b4-a1a939222ea3/59f3a675-0ec5-407b-bb19-7d9a2c9c96aa"
-					(reference "D6")
+					(reference "D7")
 					(unit 1)
 				)
 			)
@@ -5592,7 +5592,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "2c45fc8a-bcc4-4313-aeca-374a3cb5e0de")
-		(property "Reference" "R8"
+		(property "Reference" "R6"
 			(at 45.72 60.9599 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5625,7 +5625,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8579706381320323072"
 			(at 43.18 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -5636,7 +5636,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor, US symbol"
+		(property "Description" "10k Ohm ±1% 0603 resistor"
 			(at 43.18 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -5678,7 +5678,7 @@
 		(instances
 			(project "MIKA"
 				(path "/66ea9e27-3ca5-4edd-a0db-1f3995e73e78/63cc9483-26fc-4cfe-88b4-a1a939222ea3/59f3a675-0ec5-407b-bb19-7d9a2c9c96aa"
-					(reference "R8")
+					(reference "R6")
 					(unit 1)
 				)
 			)
@@ -5701,7 +5701,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "30175d18-769c-4cf5-98fe-c1abd5d1092e")
-		(property "Reference" "R13"
+		(property "Reference" "R11"
 			(at 137.668 90.17 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5711,7 +5711,7 @@
 				)
 			)
 		)
-		(property "Value" "15.8k"
+		(property "Value" "16k"
 			(at 141.986 90.17 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5732,7 +5732,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8586177518500397056"
 			(at 139.7 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -5743,7 +5743,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor, US symbol"
+		(property "Description" "16k Ohm ±1% 0603 resistor"
 			(at 139.7 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -5754,7 +5754,7 @@
 				)
 			)
 		)
-		(property "P/N" "CRCW060315K8FKEA"
+		(property "P/N" "0603WAF1602T5E"
 			(at 139.7 90.17 90)
 			(hide yes)
 			(show_name no)
@@ -5765,7 +5765,7 @@
 				)
 			)
 		)
-		(property "LCSC P/N" "C843918"
+		(property "LCSC P/N" "C4210"
 			(at 139.7 90.17 90)
 			(hide yes)
 			(show_name no)
@@ -5785,7 +5785,7 @@
 		(instances
 			(project "MIKA"
 				(path "/66ea9e27-3ca5-4edd-a0db-1f3995e73e78/63cc9483-26fc-4cfe-88b4-a1a939222ea3/59f3a675-0ec5-407b-bb19-7d9a2c9c96aa"
-					(reference "R13")
+					(reference "R11")
 					(unit 1)
 				)
 			)
@@ -5808,7 +5808,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "554c6273-4c35-418e-b9d9-5d7b3feeab64")
-		(property "Reference" "C6"
+		(property "Reference" "C3"
 			(at 38.1 49.5299 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5841,7 +5841,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8586177280427642880"
 			(at 34.29 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -5852,7 +5852,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
+		(property "Description" "0.1uF 50V X7R 0603 MLCC"
 			(at 34.29 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -5894,7 +5894,7 @@
 		(instances
 			(project "MIKA"
 				(path "/66ea9e27-3ca5-4edd-a0db-1f3995e73e78/63cc9483-26fc-4cfe-88b4-a1a939222ea3/59f3a675-0ec5-407b-bb19-7d9a2c9c96aa"
-					(reference "C6")
+					(reference "C3")
 					(unit 1)
 				)
 			)
@@ -5917,7 +5917,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "5f8c95be-4bec-4715-b67b-6a9afc6a3131")
-		(property "Reference" "R9"
+		(property "Reference" "R7"
 			(at 67.31 54.61 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5948,7 +5948,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8579706226143518720"
 			(at 67.31 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -5959,7 +5959,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor, US symbol"
+		(property "Description" "33 Ohm ±1% 0603 resistor"
 			(at 67.31 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -5970,7 +5970,7 @@
 				)
 			)
 		)
-		(property "P/N" "MCT06030C3309FP500"
+		(property "P/N" "0603WAF330JT5E"
 			(at 67.31 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -5981,7 +5981,7 @@
 				)
 			)
 		)
-		(property "LCSC P/N" "C2074308"
+		(property "LCSC P/N" "C23140"
 			(at 67.31 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -6001,7 +6001,7 @@
 		(instances
 			(project "MIKA"
 				(path "/66ea9e27-3ca5-4edd-a0db-1f3995e73e78/63cc9483-26fc-4cfe-88b4-a1a939222ea3/59f3a675-0ec5-407b-bb19-7d9a2c9c96aa"
-					(reference "R9")
+					(reference "R7")
 					(unit 1)
 				)
 			)
@@ -6068,7 +6068,7 @@
 				(justify left top)
 			)
 		)
-		(property "Description" "Hot Swap Voltage Controllers 3.2-V to 65-V industrial RPP controller with load disconnect, OVP, and high gate drive"
+		(property "Description" "TI LM74502 reverse-polarity/OV controller, SOT-23-8"
 			(at 58.42 77.47 0)
 			(hide yes)
 			(show_name no)
@@ -6205,7 +6205,7 @@
 				)
 			)
 		)
-		(property "Description" "N-MOSFET transistor, drain/source/gate"
+		(property "Description" "Nexperia 100V 12mOhm N-MOSFET, LFPAK56"
 			(at 55.88 46.99 0)
 			(hide yes)
 			(show_name no)
@@ -6227,7 +6227,18 @@
 				)
 			)
 		)
-		(property "LCSC P/N" "C20443035"
+		(property "LCSC P/N" ""
+			(at 55.88 46.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser P/N" "771-PSMN012-100YSFX"
 			(at 55.88 46.99 0)
 			(hide yes)
 			(show_name no)
@@ -6279,7 +6290,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "9ad8d2ea-210c-4b9b-a887-7ae5ea15f9b5")
-		(property "Reference" "C11"
+		(property "Reference" "C8"
 			(at 113.284 89.154 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6312,7 +6323,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8586177280427642880"
 			(at 110.49 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -6323,7 +6334,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
+		(property "Description" "0.1uF 50V X7R 0603 MLCC"
 			(at 110.49 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -6365,7 +6376,7 @@
 		(instances
 			(project "MIKA"
 				(path "/66ea9e27-3ca5-4edd-a0db-1f3995e73e78/63cc9483-26fc-4cfe-88b4-a1a939222ea3/59f3a675-0ec5-407b-bb19-7d9a2c9c96aa"
-					(reference "C11")
+					(reference "C8")
 					(unit 1)
 				)
 			)
@@ -6388,7 +6399,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "9b1ddc4f-24aa-46be-8d1e-e07bf585137f")
-		(property "Reference" "C9"
+		(property "Reference" "C6"
 			(at 54.864 62.23 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6421,7 +6432,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8755242188840554496"
 			(at 60.96 63.5 0)
 			(hide yes)
 			(show_name no)
@@ -6432,7 +6443,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
+		(property "Description" "10nF 50V X7R 0603 MLCC"
 			(at 60.96 63.5 0)
 			(hide yes)
 			(show_name no)
@@ -6474,7 +6485,7 @@
 		(instances
 			(project "MIKA"
 				(path "/66ea9e27-3ca5-4edd-a0db-1f3995e73e78/63cc9483-26fc-4cfe-88b4-a1a939222ea3/59f3a675-0ec5-407b-bb19-7d9a2c9c96aa"
-					(reference "C9")
+					(reference "C6")
 					(unit 1)
 				)
 			)
@@ -6497,7 +6508,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a4deae88-7df1-4411-8ab3-b2332c17194a")
-		(property "Reference" "C10"
+		(property "Reference" "C7"
 			(at 112.395 49.5299 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6530,7 +6541,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8588884955182718976"
 			(at 109.22 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -6541,7 +6552,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
+		(property "Description" "10uF 50V X5R 0805 MLCC"
 			(at 109.22 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -6583,7 +6594,7 @@
 		(instances
 			(project "MIKA"
 				(path "/66ea9e27-3ca5-4edd-a0db-1f3995e73e78/63cc9483-26fc-4cfe-88b4-a1a939222ea3/59f3a675-0ec5-407b-bb19-7d9a2c9c96aa"
-					(reference "C10")
+					(reference "C7")
 					(unit 1)
 				)
 			)
@@ -6649,7 +6660,7 @@
 				)
 			)
 		)
-		(property "Description" "N-MOSFET transistor, drain/source/gate"
+		(property "Description" "Nexperia 100V 12mOhm N-MOSFET, LFPAK56"
 			(at 93.98 46.99 0)
 			(hide yes)
 			(show_name no)
@@ -6671,7 +6682,18 @@
 				)
 			)
 		)
-		(property "LCSC P/N" "C20443035"
+		(property "LCSC P/N" ""
+			(at 93.98 46.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser P/N" "771-PSMN012-100YSFX"
 			(at 93.98 46.99 0)
 			(hide yes)
 			(show_name no)
@@ -6723,7 +6745,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "be94d869-90f2-4669-bef8-7f9b9e85a653")
-		(property "Reference" "R11"
+		(property "Reference" "R9"
 			(at 118.618 90.424 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6733,7 +6755,7 @@
 				)
 			)
 		)
-		(property "Value" "7.32k"
+		(property "Value" "7.5k"
 			(at 123.19 90.17 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6754,7 +6776,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8579706311283560448"
 			(at 120.65 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -6765,7 +6787,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor, US symbol"
+		(property "Description" "7.5k Ohm ±1% 0603 resistor"
 			(at 120.65 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -6776,7 +6798,7 @@
 				)
 			)
 		)
-		(property "P/N" "RT0603BRE077K32L"
+		(property "P/N" "0603WAF7501T5E"
 			(at 120.65 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -6787,7 +6809,7 @@
 				)
 			)
 		)
-		(property "LCSC P/N" "C862286"
+		(property "LCSC P/N" "C23234"
 			(at 120.65 90.17 90)
 			(hide yes)
 			(show_name no)
@@ -6807,7 +6829,7 @@
 		(instances
 			(project "MIKA"
 				(path "/66ea9e27-3ca5-4edd-a0db-1f3995e73e78/63cc9483-26fc-4cfe-88b4-a1a939222ea3/59f3a675-0ec5-407b-bb19-7d9a2c9c96aa"
-					(reference "R11")
+					(reference "R9")
 					(unit 1)
 				)
 			)
@@ -6831,7 +6853,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c99346f3-cf25-4b2b-b50c-e7e063bd40c1")
-		(property "Reference" "C7"
+		(property "Reference" "C4"
 			(at 31.75 82.5499 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6864,7 +6886,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8556213788459761664"
 			(at 35.56 83.82 0)
 			(hide yes)
 			(show_name no)
@@ -6875,7 +6897,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
+		(property "Description" "1uF 50V X5R 0603 MLCC"
 			(at 35.56 83.82 0)
 			(hide yes)
 			(show_name no)
@@ -6886,7 +6908,7 @@
 				)
 			)
 		)
-		(property "P/N" "CC0603KRX7R9BB105"
+		(property "P/N" "CL10A105KB8NNNC"
 			(at 32.385 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -6897,7 +6919,7 @@
 				)
 			)
 		)
-		(property "LCSC P/N" "C559769"
+		(property "LCSC P/N" "C15849"
 			(at 35.56 83.82 0)
 			(hide yes)
 			(show_name no)
@@ -6917,7 +6939,7 @@
 		(instances
 			(project "MIKA"
 				(path "/66ea9e27-3ca5-4edd-a0db-1f3995e73e78/63cc9483-26fc-4cfe-88b4-a1a939222ea3/59f3a675-0ec5-407b-bb19-7d9a2c9c96aa"
-					(reference "C7")
+					(reference "C4")
 					(unit 1)
 				)
 			)
@@ -6940,7 +6962,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d82c2d9c-5f25-43a3-bd89-29d34615c72c")
-		(property "Reference" "C12"
+		(property "Reference" "C9"
 			(at 132.08 88.9 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6973,7 +6995,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8586177280427642880"
 			(at 129.54 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -6984,7 +7006,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
+		(property "Description" "0.1uF 50V X7R 0603 MLCC"
 			(at 129.54 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -7026,7 +7048,7 @@
 		(instances
 			(project "MIKA"
 				(path "/66ea9e27-3ca5-4edd-a0db-1f3995e73e78/63cc9483-26fc-4cfe-88b4-a1a939222ea3/59f3a675-0ec5-407b-bb19-7d9a2c9c96aa"
-					(reference "C12")
+					(reference "C9")
 					(unit 1)
 				)
 			)
@@ -7049,7 +7071,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "dc50b215-6e88-4055-b18d-dec3d913aa62")
-		(property "Reference" "R10"
+		(property "Reference" "R8"
 			(at 118.11 78.74 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7082,7 +7104,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8579706350726930432"
 			(at 115.57 77.47 0)
 			(hide yes)
 			(show_name no)
@@ -7093,7 +7115,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor, US symbol"
+		(property "Description" "100k Ohm ±1% 0603 resistor"
 			(at 115.57 77.47 0)
 			(hide yes)
 			(show_name no)
@@ -7135,7 +7157,7 @@
 		(instances
 			(project "MIKA"
 				(path "/66ea9e27-3ca5-4edd-a0db-1f3995e73e78/63cc9483-26fc-4cfe-88b4-a1a939222ea3/59f3a675-0ec5-407b-bb19-7d9a2c9c96aa"
-					(reference "R10")
+					(reference "R8")
 					(unit 1)
 				)
 			)
@@ -7158,7 +7180,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f07653c5-8d88-4702-88df-582da9d44e81")
-		(property "Reference" "R12"
+		(property "Reference" "R10"
 			(at 137.16 77.47 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7189,7 +7211,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8579706350726930432"
 			(at 134.62 77.47 0)
 			(hide yes)
 			(show_name no)
@@ -7200,7 +7222,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor, US symbol"
+		(property "Description" "100k Ohm ±1% 0603 resistor"
 			(at 134.62 77.47 0)
 			(hide yes)
 			(show_name no)
@@ -7242,7 +7264,7 @@
 		(instances
 			(project "MIKA"
 				(path "/66ea9e27-3ca5-4edd-a0db-1f3995e73e78/63cc9483-26fc-4cfe-88b4-a1a939222ea3/59f3a675-0ec5-407b-bb19-7d9a2c9c96aa"
-					(reference "R12")
+					(reference "R10")
 					(unit 1)
 				)
 			)
