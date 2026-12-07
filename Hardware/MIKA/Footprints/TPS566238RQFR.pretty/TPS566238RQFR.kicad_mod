@@ -32,7 +32,7 @@
   (pad 7 smd rect (at 0.925 -0.5 90) (size 0.250 0.550) (layers F.Cu F.Paste F.Mask))
   (pad 8 smd rect (at 0.250 -0.3 0) (size 0.250 1.300) (layers F.Cu F.Paste F.Mask))
   (pad 9 smd rect (at -0.250 -0.675 0) (size 0.250 0.550) (layers F.Cu F.Paste F.Mask))
-  (model TPS566238RQFR.stp
+  (model "${KIPRJMOD}/3D Models/TPS566238RQFR.stp"
     (at (xyz 0 0 0))
     (scale (xyz 1 1 1))
     (rotate (xyz 0 0 0))

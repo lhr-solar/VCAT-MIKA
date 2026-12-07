@@ -1641,4 +1641,15 @@
 			(xyz 0 0 90)
 		)
 	)
+	(model "${KIPRJMOD}/3D Models/CM5_green.stpZ"
+		(offset
+			(xyz 36.5 -3.5 1.5)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 -90)
+		)
+	)
 )

@@ -37,7 +37,7 @@
   (fp_arc (start 0 6.15) (end 0.000 6.1) (angle -180) (layer F.SilkS) (width 0.2))
   (pad 1 smd rect (at 0.000 3.55 0) (size 2.000 4.000) (layers F.Cu F.Paste F.Mask))
   (pad 2 smd rect (at 0.000 -3.55 0) (size 2.000 4.000) (layers F.Cu F.Paste F.Mask))
-  (model EEE-FP1V101AL.stp
+  (model "${KIPRJMOD}/3D Models/EEE-FP1V101AL.stp"
     (at (xyz 0 0 0))
     (scale (xyz 1 1 1))
     (rotate (xyz -90 0 90))

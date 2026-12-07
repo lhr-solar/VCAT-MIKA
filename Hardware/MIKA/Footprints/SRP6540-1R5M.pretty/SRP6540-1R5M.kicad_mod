@@ -23,7 +23,7 @@
   (fp_line (start -3.6 3.25) (end 3.6 3.25) (layer F.SilkS) (width 0.2))
   (pad 1 smd rect (at -2.8 0 0) (size 2.9 3.2) (layers F.Cu F.Paste F.Mask))
   (pad 2 smd rect (at 2.8 0 0) (size 2.9 3.2) (layers F.Cu F.Paste F.Mask))
-  (model SRP6540-1R5M.stp
+  (model "${KIPRJMOD}/3D Models/SRP6540-1R5M.stp"
     (at (xyz 0 0 0))
     (scale (xyz 1 1 1))
     (rotate (xyz 0 0 0))

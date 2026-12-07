@@ -3835,9 +3835,9 @@
 		)
 		(uuid "4d89c308-bf24-439c-b199-8c434fe67164")
 	)
-	(text "2 Antennas\nCell\nGNSS"
+	(text "3 Antennas\nCell\nDiversity\nGNSS"
 		(exclude_from_sim no)
-		(at 270.51 105.41 0)
+		(at 270.51 129.54 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3870,6 +3870,19 @@
 		)
 		(uuid "5d52d5ef-269a-4bd3-8a84-29d45b84dca5")
 	)
+	(text "MH4F-Ufl jumpers"
+		(exclude_from_sim no)
+		(at 270.51 147.32 0)
+		(effects
+			(font
+				(size 1.905 1.905)
+				(thickness 0.381)
+				(bold yes)
+				(italic yes)
+			)
+		)
+		(uuid "635df544-61c1-4c54-9e29-8d30e2d65868")
+	)
 	(text "CM5 High Speed Pins"
 		(exclude_from_sim no)
 		(at 33.02 20.32 0)
@@ -3896,7 +3909,7 @@
 	)
 	(text "Ufl-Ufl jumpers"
 		(exclude_from_sim no)
-		(at 243.84 106.68 0)
+		(at 269.24 113.03 0)
 		(effects
 			(font
 				(size 1.905 1.905)
@@ -4615,16 +4628,6 @@
 		)
 		(uuid "065a7a8b-1b4a-4c4b-9da4-748dff28ad5b")
 	)
-	(polyline
-		(pts
-			(xy 262.89 101.6) (xy 264.16 102.87)
-		)
-		(stroke
-			(width 0.508)
-			(type solid)
-		)
-		(uuid "09e2e778-5646-4d93-aa3e-bfea59fb911f")
-	)
 	(wire
 		(pts
 			(xy 38.1 118.11) (xy 52.07 118.11)
@@ -4767,6 +4770,16 @@
 	)
 	(polyline
 		(pts
+			(xy 259.08 125.73) (xy 259.08 118.11)
+		)
+		(stroke
+			(width 0.508)
+			(type solid)
+		)
+		(uuid "374b4ffe-ec19-4c47-a01f-1f7688571bb2")
+	)
+	(polyline
+		(pts
 			(xy 234.95 116.84) (xy 255.27 116.84)
 		)
 		(stroke
@@ -4807,7 +4820,7 @@
 	)
 	(polyline
 		(pts
-			(xy 259.08 114.3) (xy 261.62 111.76)
+			(xy 259.08 137.16) (xy 261.62 134.62)
 		)
 		(stroke
 			(width 0.508)
@@ -4824,16 +4837,6 @@
 			(type default)
 		)
 		(uuid "3d14513d-08eb-4b09-8520-5614db299d18")
-	)
-	(polyline
-		(pts
-			(xy 259.08 106.68) (xy 262.89 106.68)
-		)
-		(stroke
-			(width 0.508)
-			(type solid)
-		)
-		(uuid "3e492459-5da9-4911-8c5b-51b92c5b0519")
 	)
 	(bus
 		(pts
@@ -4865,16 +4868,6 @@
 		)
 		(uuid "420e3887-b060-4292-a27a-6786e8d71554")
 	)
-	(polyline
-		(pts
-			(xy 234.95 102.87) (xy 259.08 102.87)
-		)
-		(stroke
-			(width 0.508)
-			(type solid)
-		)
-		(uuid "422c63ec-22a8-478a-899e-c9aaf1f484f8")
-	)
 	(wire
 		(pts
 			(xy 35.56 64.77) (xy 52.07 64.77)
@@ -4894,16 +4887,6 @@
 			(type default)
 		)
 		(uuid "44eed793-d262-469b-a876-b55494a7a203")
-	)
-	(polyline
-		(pts
-			(xy 256.54 109.22) (xy 256.54 115.57)
-		)
-		(stroke
-			(width 0.508)
-			(type solid)
-		)
-		(uuid "47fa6a0e-114a-4f2d-9cb7-0e7f783753eb")
 	)
 	(wire
 		(pts
@@ -4937,7 +4920,7 @@
 	)
 	(polyline
 		(pts
-			(xy 261.62 111.76) (xy 262.89 111.76)
+			(xy 261.62 134.62) (xy 262.89 134.62)
 		)
 		(stroke
 			(width 0.508)
@@ -4984,6 +4967,16 @@
 			(type default)
 		)
 		(uuid "536a737d-8be7-4d08-a9f3-dee0556cf4c7")
+	)
+	(polyline
+		(pts
+			(xy 259.08 118.11) (xy 257.81 116.84)
+		)
+		(stroke
+			(width 0.508)
+			(type solid)
+		)
+		(uuid "53b37650-8312-4b7f-8bd9-3ec97c97116c")
 	)
 	(wire
 		(pts
@@ -5057,23 +5050,13 @@
 	)
 	(polyline
 		(pts
-			(xy 264.16 106.68) (xy 262.89 107.95)
+			(xy 264.16 128.27) (xy 262.89 129.54)
 		)
 		(stroke
 			(width 0.508)
 			(type solid)
 		)
 		(uuid "61db8c14-aaec-4f31-8a7e-bf6cf2df9c39")
-	)
-	(polyline
-		(pts
-			(xy 259.08 138.43) (xy 259.08 140.97)
-		)
-		(stroke
-			(width 0.508)
-			(type solid)
-		)
-		(uuid "64ddb603-f982-47c3-971e-3f53ca165ea7")
 	)
 	(wire
 		(pts
@@ -5115,6 +5098,16 @@
 		)
 		(uuid "69a38271-1c24-4263-9b62-1729d5811609")
 	)
+	(polyline
+		(pts
+			(xy 261.62 128.27) (xy 262.89 128.27)
+		)
+		(stroke
+			(width 0.508)
+			(type solid)
+		)
+		(uuid "6a99f791-29cf-428a-a92d-6b8e20371e32")
+	)
 	(wire
 		(pts
 			(xy 52.07 31.75) (xy 35.56 31.75)
@@ -5135,16 +5128,6 @@
 		)
 		(uuid "6b541c1c-a795-495e-a351-458e8b1a6bb4")
 	)
-	(polyline
-		(pts
-			(xy 256.54 115.57) (xy 255.27 116.84)
-		)
-		(stroke
-			(width 0.508)
-			(type solid)
-		)
-		(uuid "6d76f81f-353a-4f69-90e4-1f9808eb3077")
-	)
 	(wire
 		(pts
 			(xy 52.07 57.15) (xy 35.56 57.15)
@@ -5157,23 +5140,13 @@
 	)
 	(polyline
 		(pts
-			(xy 256.54 143.51) (xy 259.08 140.97)
+			(xy 256.54 143.51) (xy 257.81 143.51)
 		)
 		(stroke
 			(width 0.508)
 			(type solid)
 		)
-		(uuid "70dcf9ab-fd5a-4fe5-a188-28ab6581a124")
-	)
-	(polyline
-		(pts
-			(xy 259.08 102.87) (xy 262.89 102.87)
-		)
-		(stroke
-			(width 0.508)
-			(type solid)
-		)
-		(uuid "72ae7734-f68f-4a9d-84ed-1d8a22bbe8f8")
+		(uuid "714c0895-bd23-43d2-a8e3-13174b77d9ad")
 	)
 	(bus
 		(pts
@@ -5197,7 +5170,7 @@
 	)
 	(polyline
 		(pts
-			(xy 262.89 110.49) (xy 262.89 113.03)
+			(xy 262.89 133.35) (xy 262.89 135.89)
 		)
 		(stroke
 			(width 0.508)
@@ -5317,17 +5290,7 @@
 	)
 	(polyline
 		(pts
-			(xy 262.89 101.6) (xy 264.16 102.87)
-		)
-		(stroke
-			(width 0.508)
-			(type solid)
-		)
-		(uuid "8401d7f9-0b67-4321-94b2-8af3361a85bd")
-	)
-	(polyline
-		(pts
-			(xy 262.89 110.49) (xy 264.16 111.76)
+			(xy 262.89 133.35) (xy 264.16 134.62)
 		)
 		(stroke
 			(width 0.508)
@@ -5487,7 +5450,7 @@
 	)
 	(polyline
 		(pts
-			(xy 264.16 111.76) (xy 262.89 113.03)
+			(xy 264.16 134.62) (xy 262.89 135.89)
 		)
 		(stroke
 			(width 0.508)
@@ -5504,6 +5467,16 @@
 			(type default)
 		)
 		(uuid "9a65d487-2660-4f29-ad9f-495e31e5ba34")
+	)
+	(polyline
+		(pts
+			(xy 259.08 125.73) (xy 261.62 128.27)
+		)
+		(stroke
+			(width 0.508)
+			(type solid)
+		)
+		(uuid "9a6cdf52-39eb-4526-82d4-8a786ed51371")
 	)
 	(wire
 		(pts
@@ -5564,6 +5537,16 @@
 			(type default)
 		)
 		(uuid "9d4636e3-21b5-400e-8c12-85648b020aed")
+	)
+	(polyline
+		(pts
+			(xy 255.27 116.84) (xy 257.81 116.84)
+		)
+		(stroke
+			(width 0.508)
+			(type solid)
+		)
+		(uuid "9d897d2c-b386-4b6b-9592-c7d10de1bcf1")
 	)
 	(wire
 		(pts
@@ -5677,16 +5660,6 @@
 	)
 	(polyline
 		(pts
-			(xy 222.25 93.98) (xy 234.95 102.87)
-		)
-		(stroke
-			(width 0.508)
-			(type solid)
-		)
-		(uuid "b4896d33-5ccb-41d8-8e95-c0cf0375fd20")
-	)
-	(polyline
-		(pts
 			(xy 252.73 143.51) (xy 256.54 143.51)
 		)
 		(stroke
@@ -5694,26 +5667,6 @@
 			(type solid)
 		)
 		(uuid "b6c0cbd1-f0de-48ea-9f8c-60ee0dd8307a")
-	)
-	(polyline
-		(pts
-			(xy 262.89 101.6) (xy 262.89 104.14)
-		)
-		(stroke
-			(width 0.508)
-			(type solid)
-		)
-		(uuid "ba3830bc-6e9b-4ba1-9ac9-e836892b1c01")
-	)
-	(polyline
-		(pts
-			(xy 259.08 106.68) (xy 256.54 109.22)
-		)
-		(stroke
-			(width 0.508)
-			(type solid)
-		)
-		(uuid "bc70a10d-261e-4267-941d-2335050dfd17")
 	)
 	(wire
 		(pts
@@ -5797,13 +5750,23 @@
 	)
 	(polyline
 		(pts
-			(xy 262.89 105.41) (xy 264.16 106.68)
+			(xy 262.89 127) (xy 264.16 128.27)
 		)
 		(stroke
 			(width 0.508)
 			(type solid)
 		)
 		(uuid "cbb7af7f-cfea-47d6-98cb-87e3e1a04900")
+	)
+	(polyline
+		(pts
+			(xy 259.08 142.24) (xy 257.81 143.51)
+		)
+		(stroke
+			(width 0.508)
+			(type solid)
+		)
+		(uuid "cbc45a83-d832-4b75-a961-c80cc36cd1cc")
 	)
 	(wire
 		(pts
@@ -5837,13 +5800,13 @@
 	)
 	(polyline
 		(pts
-			(xy 264.16 102.87) (xy 262.89 104.14)
+			(xy 259.08 137.16) (xy 259.08 142.24)
 		)
 		(stroke
 			(width 0.508)
 			(type solid)
 		)
-		(uuid "d36891ee-dae7-4df4-af76-d30c1498d609")
+		(uuid "d355ec7e-9083-4222-9241-71bc4079b34e")
 	)
 	(wire
 		(pts
@@ -5867,23 +5830,13 @@
 	)
 	(polyline
 		(pts
-			(xy 262.89 110.49) (xy 264.16 111.76)
+			(xy 262.89 133.35) (xy 264.16 134.62)
 		)
 		(stroke
 			(width 0.508)
 			(type solid)
 		)
 		(uuid "dc119528-41a3-4593-b7b8-ad5e2f844735")
-	)
-	(polyline
-		(pts
-			(xy 259.08 114.3) (xy 259.08 138.43)
-		)
-		(stroke
-			(width 0.508)
-			(type solid)
-		)
-		(uuid "df67d9f7-11fb-4b2d-b75a-568b004ff235")
 	)
 	(wire
 		(pts
@@ -5907,7 +5860,7 @@
 	)
 	(polyline
 		(pts
-			(xy 262.89 105.41) (xy 264.16 106.68)
+			(xy 262.89 127) (xy 264.16 128.27)
 		)
 		(stroke
 			(width 0.508)
@@ -5927,7 +5880,7 @@
 	)
 	(polyline
 		(pts
-			(xy 262.89 105.41) (xy 262.89 107.95)
+			(xy 262.89 127) (xy 262.89 129.54)
 		)
 		(stroke
 			(width 0.508)
@@ -6057,7 +6010,7 @@
 	)
 	(wire
 		(pts
-			(xy 278.13 111.76) (xy 276.86 111.76)
+			(xy 278.13 135.89) (xy 276.86 135.89)
 		)
 		(stroke
 			(width 0)
@@ -6745,7 +6698,7 @@
 	)
 	(hierarchical_label "GND"
 		(shape bidirectional)
-		(at 278.13 111.76 0)
+		(at 278.13 135.89 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7986,7 +7939,7 @@
 		)
 	)
 	(sheet
-		(at 264.16 100.33)
+		(at 264.16 124.46)
 		(size 12.7 13.97)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -8002,7 +7955,7 @@
 		)
 		(uuid "c3d8dd55-6075-4efd-a103-4dc0bc717cf1")
 		(property "Sheetname" "SMA Antenna"
-			(at 264.16 99.6184 0)
+			(at 264.16 123.7484 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8013,7 +7966,7 @@
 			)
 		)
 		(property "Sheetfile" "SMA_Antenna.kicad_sch"
-			(at 264.16 114.8846 0)
+			(at 264.16 139.0146 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8025,7 +7978,7 @@
 			)
 		)
 		(pin "GND" bidirectional
-			(at 276.86 111.76 0)
+			(at 276.86 135.89 0)
 			(uuid "85bdf879-99ee-4fe0-ac6c-2cd00f83de93")
 			(effects
 				(font

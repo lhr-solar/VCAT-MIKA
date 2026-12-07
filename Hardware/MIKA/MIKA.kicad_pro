@@ -545,7 +545,7 @@
       "netlist": "",
       "plot": "",
       "specctra_dsn": "",
-      "step": "",
+      "step": "MIKA.step",
       "vrml": ""
     },
     "page_layout_descr_file": ""
@@ -909,7 +909,7 @@
         "uuid": "66ea9e27-3ca5-4edd-a0db-1f3995e73e78"
       }
     ],
-    "used_designators": "#PWR1-30,D1-39,R1-84,#FLG1-7,IC1-10,J1-19,C1-123,FB1-2,F1-6,JP1-19,L1-3,Module1,Q1-4,SW1-2,TP1-7,TP_3.3V1,U1-17,Y1-2,H1-6",
+    "used_designators": "D1-39,#PWR1-30,J1-19,IC1-10,R1-84,#FLG1-7,C1-123,FB1-2,F1-6,JP1-19,L1-3,Module1,Q1-4,SW1-2,TP1-7,TP_3.3V1,U1-17,Y1-2,H1-6",
     "variants": []
   },
   "sheets": [

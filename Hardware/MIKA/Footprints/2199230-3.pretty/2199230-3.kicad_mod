@@ -101,9 +101,26 @@
   (pad 26 smd rect (at -3 3.75) (size 0.3 1.55) (layers F.Cu F.Paste F.Mask))
   (pad 28 smd rect (at -2.5 3.75) (size 0.3 1.55) (layers F.Cu F.Paste F.Mask))
   (pad 30 smd rect (at -2 3.75) (size 0.3 1.55) (layers F.Cu F.Paste F.Mask))
-  (model ${KISYS3DMOD}/Connector_TE-Connectivity.3dshapes/TE_2199230_Bus_M.2_B_H4.2mm_P0.5mm_Horizontal.wrl
-    (at (xyz 0 0 0))
-    (scale (xyz 1 1 1))
-    (rotate (xyz 0 0 0))
-  )
+	(model "${KIPRJMOD}/3D Models/RM520N-GL.step"
+		(offset
+			(xyz 0 -0.2 3.5)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+	(model "${KIPRJMOD}/3D Models/2199230-3.stp"
+		(offset
+			(xyz 0 -3.98 2.21)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -90 0 0)
+		)
+	)
 )

@@ -30,7 +30,7 @@
   (pad 9 thru_hole circle (at -4 -15.28) (size 1.1 1.1) (drill 0.7) (layers *.Cu *.Mask))
   (pad "SH" thru_hole circle (at -6.57 -11.78) (size 3.4 3.4) (drill 2.3) (layers *.Cu *.Mask))
   (pad "SH" thru_hole circle (at 6.57 -11.78) (size 3.4 3.4) (drill 2.3) (layers *.Cu *.Mask))
-  (model 48405-0003.stp
+  (model "${KIPRJMOD}/3D Models/0484050003.stp"
     (at (xyz 0.00078740155720335 0.63779530562754 0.15393701125318))
     (scale (xyz 1 1 1))
     (rotate (xyz 0 0 -180))

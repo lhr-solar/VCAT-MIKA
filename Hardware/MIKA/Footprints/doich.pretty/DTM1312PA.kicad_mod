@@ -151,7 +151,7 @@
 			(width 0.2)
 			(type solid)
 		)
-		(layer "Edge.Cuts")
+		(layer "Dwgs.User")
 		(uuid "37715567-4147-4b7d-bd75-2c4709d0f7de")
 	)
 	(fp_line

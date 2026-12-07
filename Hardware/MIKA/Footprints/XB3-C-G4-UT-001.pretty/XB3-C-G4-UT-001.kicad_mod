@@ -595,36 +595,7 @@
 			)
 		)
 	)
-	(zone
-		(net 0)
-		(net_name "")
-		(layers "*.Cu" "*.Paste")
-		(uuid "572994e8-7858-4851-87ae-edcd4f9edcad")
-		(name "BLEKEEPOUT")
-		(hatch edge 0.5)
-		(connect_pads
-			(clearance 0)
-		)
-		(min_thickness 0.25)
-		(filled_areas_thickness no)
-		(keepout
-			(tracks not_allowed)
-			(vias allowed)
-			(pads allowed)
-			(copperpour not_allowed)
-			(footprints allowed)
-		)
-		(fill
-			(thermal_gap 0.5)
-			(thermal_bridge_width 0.5)
-		)
-		(polygon
-			(pts
-				(xy 3.048 -53.086) (xy 44.196 -53.086) (xy 44.196 -12.192) (xy 3.048 -12.192)
-			)
-		)
-	)
-	(model "${KIPRJMOD}/3Dmodels/XB3-CAT1-Tha.STEP"
+	(model "${KIPRJMOD}/3D Models/XB3-CAT1-Tha.STEP"
 		(offset
 			(xyz 15.24 -21.59 6.9864)
 		)
@@ -635,26 +606,26 @@
 			(xyz 0 180 0)
 		)
 	)
-	(model "${KIPRJMOD}/3Dmodels/M22-7131042.stp"
+	(model "${KICAD10_3DMODEL_DIR}/Connector_PinSocket_2.00mm.3dshapes/PinSocket_1x10_P2.00mm_Vertical.step"
 		(offset
-			(xyz -11 3.65 0)
+			(xyz -10.9982 3.6744 0)
 		)
 		(scale
 			(xyz 1 1 1)
 		)
 		(rotate
-			(xyz 0 0 90)
+			(xyz 0 0 0)
 		)
 	)
-	(model "${KIPRJMOD}/3Dmodels/M22-7131042.stp"
+	(model "${KICAD10_3DMODEL_DIR}/Connector_PinSocket_2.00mm.3dshapes/PinSocket_1x10_P2.00mm_Vertical.step"
 		(offset
-			(xyz 11 3.65 0)
+			(xyz 10.9982 3.6642 0)
 		)
 		(scale
 			(xyz 1 1 1)
 		)
 		(rotate
-			(xyz 0 0 90)
+			(xyz 0 0 0)
 		)
 	)
 )

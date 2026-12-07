@@ -24,4 +24,9 @@
   (fp_line (start 3.55 3.25) (end 3.55 2.02) (layer F.SilkS) (width 0.127))
   (fp_line (start -3.55 -3.25) (end -3.55 -2.02) (layer F.SilkS) (width 0.127))
   (fp_line (start -3.55 3.25) (end -3.55 2.02) (layer F.SilkS) (width 0.127))
+	(model "${KIPRJMOD}/3D Models/SPM6530T-1R5M-HZ.step"
+		(offset (xyz 0 0 0))
+		(scale (xyz 1 1 1))
+		(rotate (xyz 0 0 0))
+	)
 )

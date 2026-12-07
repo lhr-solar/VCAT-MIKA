@@ -14,4 +14,5 @@
 	(lib (name "SPM6530T-1R5M-HZ") (type "KiCad") (uri "${KIPRJMOD}/Footprints/SPM6530T-1R5M-HZ.pretty") (options "") (descr ""))
 	(lib (name "XB3-C-G4-UT-001") (type "KiCad") (uri "${KIPRJMOD}/Footprints/XB3-C-G4-UT-001.pretty") (options "") (descr "Digi XBee 3 Cellular THT"))
 	(lib (name "2199230-3") (type "KiCad") (uri "${KIPRJMOD}/Footprints/2199230-3.pretty") (options "") (descr "TE 2199230 M.2 Key B"))
+	(lib (name "CX90MW8-16P1") (type "KiCad") (uri "${KIPRJMOD}/Footprints/CX90MW8-16P1.pretty") (options "") (descr "Hirose CX90MW8-16P1 mid-mount USB-C"))
 )

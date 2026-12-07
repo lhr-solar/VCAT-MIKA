@@ -194,7 +194,7 @@
 	)
 	(rectangle
 		(start 52.07 45.72)
-		(end 153.67 83.82)
+		(end 153.67 100.33)
 		(stroke
 			(width 0.254)
 			(type dash)
@@ -239,6 +239,17 @@
 		)
 		(uuid "a4ff4be0-44ba-4e3e-850c-736677b073b6")
 	)
+	(text "Cellular diversity"
+		(exclude_from_sim no)
+		(at 59.69 86.995 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "cd548369-299c-46c7-8c81-5bcdf4ba6aac")
+	)
 	(junction
 		(at 135.89 77.47)
 		(diameter 0)
@@ -246,10 +257,26 @@
 		(uuid "28225d71-b91a-4d29-8943-70161c7902fd")
 	)
 	(junction
+		(at 135.89 93.98)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "b6fd09b4-33b1-464b-b0a3-bfb02c958f94")
+	)
+	(junction
 		(at 135.89 60.96)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "e85b2889-259e-42eb-82c1-298e111a077b")
+	)
+	(wire
+		(pts
+			(xy 100.33 92.71) (xy 101.6 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1922c322-d7d7-4c66-9af8-80b37064348f")
 	)
 	(wire
 		(pts
@@ -260,6 +287,16 @@
 			(type default)
 		)
 		(uuid "268ffde1-5316-41ba-8ae9-37e6ca5e6378")
+	)
+	(wire
+		(pts
+			(xy 100.33 91.44) (xy 100.33 92.71)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6187aa14-076e-4b0a-bcc1-aeb5abe78bd9")
 	)
 	(wire
 		(pts
@@ -283,6 +320,26 @@
 	)
 	(wire
 		(pts
+			(xy 135.89 91.44) (xy 135.89 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "820c91dd-97a6-4ff2-a041-b4eb552c198a")
+	)
+	(wire
+		(pts
+			(xy 101.6 93.98) (xy 135.89 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "83a87769-606d-44ae-b3a2-9a754e7dc027")
+	)
+	(wire
+		(pts
 			(xy 105.41 53.34) (xy 130.81 53.34)
 		)
 		(stroke
@@ -303,6 +360,16 @@
 	)
 	(wire
 		(pts
+			(xy 105.41 86.36) (xy 130.81 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "911a2c7e-973e-4e63-9058-d21576ade371")
+	)
+	(wire
+		(pts
 			(xy 135.89 74.93) (xy 135.89 77.47)
 		)
 		(stroke
@@ -310,6 +377,16 @@
 			(type default)
 		)
 		(uuid "9554295d-267a-48af-a81d-b5b99b0feab7")
+	)
+	(wire
+		(pts
+			(xy 135.89 93.98) (xy 139.7 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c04f6a49-4a34-415a-b275-e57b4bfbea4e")
 	)
 	(wire
 		(pts
@@ -381,6 +458,16 @@
 		)
 		(uuid "42beaa36-4a30-4e37-96eb-eb47ed7a6558")
 	)
+	(label "ANT_DIV"
+		(at 110.49 86.36 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "dc30ade7-eba3-4f8b-8ef2-1c1eb2b312d8")
+	)
 	(label "ANT_MAIN"
 		(at 110.49 53.34 0)
 		(effects
@@ -401,6 +488,17 @@
 			(justify left)
 		)
 		(uuid "44b97f82-0174-4e9f-95ae-e26434ba9c93")
+	)
+	(hierarchical_label "GND"
+		(shape bidirectional)
+		(at 139.7 93.98 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "7eed2070-c314-4cb9-bfc9-d4cb7ead043d")
 	)
 	(hierarchical_label "GND"
 		(shape bidirectional)
@@ -509,6 +607,209 @@
 			(project "MIKA"
 				(path "/66ea9e27-3ca5-4edd-a0db-1f3995e73e78/c2d6fcaf-19aa-4c33-838f-5e0ce95c1959/c3d8dd55-6075-4efd-a103-4dc0bc717cf1"
 					(reference "J17")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:Conn_Coaxial")
+		(at 135.89 86.36 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "4b8d18df-bbb6-454c-9114-321c08e74f50")
+		(property "Reference" "J21"
+			(at 135.89 82.55 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "BWSMA-KWE-Z001"
+			(at 124.46 88.9 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Connector_Coaxial:SMA_BAT_Wireless_BWSMA-KWE-Z001"
+			(at 135.89 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8756480486900547584"
+			(at 135.89 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "SMA female jack, 90 deg PCB mount, 50 Ohm (same SMA type as RV55 router)"
+			(at 135.89 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "P/N" "BWSMA-KWE-Z001"
+			(at 135.89 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC P/N" "C496551"
+			(at 135.89 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "0e58496a-5f65-43ee-bed1-2cce7c4c0401")
+		)
+		(pin "2"
+			(uuid "df300409-f076-467e-a4fc-a207079c2007")
+		)
+		(instances
+			(project "MIKA"
+				(path "/66ea9e27-3ca5-4edd-a0db-1f3995e73e78/c2d6fcaf-19aa-4c33-838f-5e0ce95c1959/c3d8dd55-6075-4efd-a103-4dc0bc717cf1"
+					(reference "J21")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:Conn_Coaxial")
+		(at 100.33 86.36 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "721f6f66-9d54-4f2b-a0ce-6e14ac5c9841")
+		(property "Reference" "J20"
+			(at 100.33 82.55 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "U.FL-R-SMT-1(80)"
+			(at 88.9 87.63 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Connector_Coaxial:U.FL_Hirose_U.FL-R-SMT-1_Vertical"
+			(at 100.33 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8588893499974963200"
+			(at 100.33 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "U.FL receptacle, jumper cable from XBee U.FL"
+			(at 100.33 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "P/N" "U.FL-R-SMT-1(80)"
+			(at 100.33 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC P/N" "C88374"
+			(at 100.33 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ef5bc2d8-c844-4481-9724-fcb7a396edbd")
+		)
+		(pin "2"
+			(uuid "e86be848-82d4-46ba-9371-3bae497f2002")
+		)
+		(instances
+			(project "MIKA"
+				(path "/66ea9e27-3ca5-4edd-a0db-1f3995e73e78/c2d6fcaf-19aa-4c33-838f-5e0ce95c1959/c3d8dd55-6075-4efd-a103-4dc0bc717cf1"
+					(reference "J20")
 					(unit 1)
 				)
 			)
