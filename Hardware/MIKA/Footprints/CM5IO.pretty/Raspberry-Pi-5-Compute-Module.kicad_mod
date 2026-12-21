@@ -1641,7 +1641,7 @@
 			(xyz 0 0 90)
 		)
 	)
-	(model "${KIPRJMOD}/3D Models/CM5_green.stpZ"
+	(model "${KIPRJMOD}/3D Models/CM5_simple.stpZ"
 		(offset
 			(xyz 36.5 -3.5 1.5)
 		)

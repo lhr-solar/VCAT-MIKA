@@ -2561,10 +2561,34 @@
 		(uuid "21b36320-03b5-4d7c-8a2e-8f1e2c9bc750")
 	)
 	(junction
+		(at 41.91 46.99)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "3c2ccfa4-8677-4964-a0cc-a80985651cff")
+	)
+	(junction
+		(at 67.31 46.99)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "4decd21e-3952-4935-ae95-4816b931799f")
+	)
+	(junction
+		(at 41.91 52.07)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "b2b66277-e8e3-4fcf-96c3-ca3f73049ec0")
+	)
+	(junction
 		(at 139.7 71.12)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "bc96c09e-c11d-470d-8c26-0cee01619285")
+	)
+	(junction
+		(at 67.31 52.07)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "eb66a8c2-2606-4bd5-bac3-7606acf95349")
 	)
 	(junction
 		(at 139.7 60.96)
@@ -2798,6 +2822,16 @@
 	)
 	(wire
 		(pts
+			(xy 67.31 52.07) (xy 67.31 57.15)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5bba00e2-bf8d-4847-901f-8b3c9ad0f2c8")
+	)
+	(wire
+		(pts
 			(xy 67.31 46.99) (xy 72.39 46.99)
 		)
 		(stroke
@@ -2835,6 +2869,26 @@
 			(type default)
 		)
 		(uuid "74c3bd2a-b2c5-449f-b591-d00467569d3d")
+	)
+	(wire
+		(pts
+			(xy 41.91 41.91) (xy 41.91 46.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7e917371-9b3d-452b-8d72-e721012b3be1")
+	)
+	(wire
+		(pts
+			(xy 41.91 52.07) (xy 41.91 57.15)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "88f8d053-4b92-4335-a3d0-29637383f700")
 	)
 	(wire
 		(pts
@@ -2915,6 +2969,16 @@
 			(type default)
 		)
 		(uuid "c4ad0812-f887-455f-9dfd-a3516c1d4b3d")
+	)
+	(wire
+		(pts
+			(xy 67.31 41.91) (xy 67.31 46.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c5f75624-118f-4984-a9b9-ab420fa0474e")
 	)
 	(bus
 		(pts
@@ -3969,4 +4033,16 @@
 			)
 		)
 	)
-)
+
+	(text "mika-Friendly Description: This is the Ethernet jack for wired data-poop\nIt carries high speed poop with ESD protection on every pair"
+		(exclude_from_sim no)
+		(at 92 104.8 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 0 132 255 1)
+			)
+			(justify left top)
+		)
+		(uuid "02e076d7-9ae3-446e-9fa9-3827d6625fe0")
+	))

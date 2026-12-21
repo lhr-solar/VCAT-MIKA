@@ -1171,8 +1171,8 @@
 		(uuid "101575a2-c124-466c-87a8-e723593b6319")
 	)
 	(rectangle
-		(start 92.075 108.585)
-		(end 138.43 118.11)
+		(start 90.17 88.265)
+		(end 136.525 97.79)
 		(stroke
 			(width 0)
 			(type dash)
@@ -1285,7 +1285,7 @@
 	)
 	(text "Power I/O"
 		(exclude_from_sim no)
-		(at 99.06 106.68 0)
+		(at 97.155 86.36 0)
 		(effects
 			(font
 				(size 1.905 1.905)
@@ -1297,7 +1297,7 @@
 	)
 	(text "NOTE: All connector consolidated into doich \n      (top level sch), display \n      power supplied through Dashboard."
 		(exclude_from_sim no)
-		(at 93.98 113.03 0)
+		(at 92.075 92.71 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5259,4 +5259,16 @@
 			)
 		)
 	)
-)
+
+	(text "mika-Friendly Description: This is the poop factory that feeds the whole board\nIt takes high poop from the car, protects it, supervises the poop, and makes lower poop\nfor every part"
+		(exclude_from_sim no)
+		(at 92 104.8 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 0 132 255 1)
+			)
+			(justify left top)
+		)
+		(uuid "833d30bf-246e-477c-8267-087c7fad873c")
+	))

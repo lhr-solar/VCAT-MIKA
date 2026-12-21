@@ -3165,4 +3165,16 @@
 			)
 		)
 	)
-)
+
+	(text "mika-Friendly Description: This takes two 5V poop sources and feeds the board from\nwhichever is higher\nIdeal diodes stop poop from flowing backward between them"
+		(exclude_from_sim no)
+		(at 92 104.8 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 0 132 255 1)
+			)
+			(justify left top)
+		)
+		(uuid "3ba1c67f-9973-45e2-8dee-32384a9fe182")
+	))

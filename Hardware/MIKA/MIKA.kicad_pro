@@ -64,7 +64,7 @@
           "min_island_area": 10.0,
           "min_thickness": 0.25,
           "pad_connection": 1,
-          "remove_islands": 0,
+          "remove_islands": 1,
           "thermal_relief_gap": 0.5,
           "thermal_relief_spoke_width": 0.5
         }
@@ -74,6 +74,21 @@
           "gap": 0.0,
           "via_gap": 0.0,
           "width": 0.0
+        },
+        {
+          "gap": 0.15,
+          "via_gap": 0.25,
+          "width": 0.1
+        },
+        {
+          "gap": 0.15,
+          "via_gap": 0.25,
+          "width": 0.14
+        },
+        {
+          "gap": 0.15,
+          "via_gap": 0.25,
+          "width": 0.15
         }
       ],
       "drc_exclusions": [],
@@ -159,7 +174,7 @@
         "min_text_height": 0.8,
         "min_text_thickness": 0.08,
         "min_through_hole_diameter": 0.3,
-        "min_track_width": 0.2,
+        "min_track_width": 0.1,
         "min_via_annular_width": 0.1,
         "min_via_diameter": 0.5,
         "solder_mask_to_copper_clearance": 0.0,
@@ -211,12 +226,20 @@
       ],
       "track_widths": [
         0.0,
+        0.1,
+        0.14,
+        0.15,
         0.2,
         0.25,
         0.3,
         0.35,
         0.5,
-        0.7
+        0.7,
+        1.0,
+        1.5,
+        2.0,
+        3.0,
+        4.0
       ],
       "tuning_pattern_settings": {
         "diff_pair_defaults": {
@@ -462,7 +485,7 @@
       "different_unit_net": "error",
       "duplicate_reference": "error",
       "duplicate_sheet_names": "error",
-      "endpoint_off_grid": "warning",
+      "endpoint_off_grid": "ignore",
       "extra_units": "error",
       "field_name_whitespace": "warning",
       "footprint_filter": "ignore",
@@ -530,6 +553,63 @@
         "via_diameter": 0.6,
         "via_drill": 0.3,
         "wire_width": 6
+      },
+      {
+        "bus_width": 12,
+        "clearance": 0.2,
+        "diff_pair_gap": 0.15,
+        "diff_pair_via_gap": 0.25,
+        "diff_pair_width": 0.1,
+        "line_style": 0,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "name": "DIFF_100",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 0,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.1,
+        "tuning_profile": "",
+        "via_diameter": 0.6,
+        "via_drill": 0.3,
+        "wire_width": 6
+      },
+      {
+        "bus_width": 12,
+        "clearance": 0.2,
+        "diff_pair_gap": 0.15,
+        "diff_pair_via_gap": 0.25,
+        "diff_pair_width": 0.15,
+        "line_style": 0,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "name": "DIFF_85",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 2,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.15,
+        "tuning_profile": "",
+        "via_diameter": 0.6,
+        "via_drill": 0.3,
+        "wire_width": 6
+      },
+      {
+        "bus_width": 12,
+        "clearance": 0.2,
+        "diff_pair_gap": 0.15,
+        "diff_pair_via_gap": 0.25,
+        "diff_pair_width": 0.14,
+        "line_style": 0,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "name": "DIFF_90",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 1,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.14,
+        "tuning_profile": "",
+        "via_diameter": 0.6,
+        "via_drill": 0.3,
+        "wire_width": 6
       }
     ],
     "meta": {
@@ -537,7 +617,60 @@
     },
     "net_colors": null,
     "netclass_assignments": null,
-    "netclass_patterns": []
+    "netclass_patterns": [
+      {
+        "netclass": "DIFF_100",
+        "pattern": "/CM5 GPIO/P0_P"
+      },
+      {
+        "netclass": "DIFF_100",
+        "pattern": "/CM5 GPIO/P0_N"
+      },
+      {
+        "netclass": "DIFF_100",
+        "pattern": "/CM5 GPIO/P1_P"
+      },
+      {
+        "netclass": "DIFF_100",
+        "pattern": "/CM5 GPIO/P1_N"
+      },
+      {
+        "netclass": "DIFF_100",
+        "pattern": "*HDMI0_D?_?"
+      },
+      {
+        "netclass": "DIFF_100",
+        "pattern": "*HDMI0_CK_?"
+      },
+      {
+        "netclass": "DIFF_90",
+        "pattern": "*/USB_D?"
+      },
+      {
+        "netclass": "DIFF_90",
+        "pattern": "*USB2.0_D?"
+      },
+      {
+        "netclass": "DIFF_90",
+        "pattern": "*XB_USB_D?"
+      },
+      {
+        "netclass": "DIFF_90",
+        "pattern": "*USB3-0-*"
+      },
+      {
+        "netclass": "DIFF_85",
+        "pattern": "*PE_CLK?"
+      },
+      {
+        "netclass": "DIFF_85",
+        "pattern": "*PE_RX?"
+      },
+      {
+        "netclass": "DIFF_85",
+        "pattern": "*PE_TX?"
+      }
+    ]
   },
   "pcbnew": {
     "last_paths": {
@@ -909,7 +1042,7 @@
         "uuid": "66ea9e27-3ca5-4edd-a0db-1f3995e73e78"
       }
     ],
-    "used_designators": "D1-39,#PWR1-30,J1-19,IC1-10,R1-84,#FLG1-7,C1-123,FB1-2,F1-6,JP1-19,L1-3,Module1,Q1-4,SW1-2,TP1-7,TP_3.3V1,U1-17,Y1-2,H1-6",
+    "used_designators": "#PWR1-30,D1-39,R1-84,#FLG1-7,IC1-10,J1-19,C1-123,FB1-2,F1-6,JP1-19,L1-3,Module1,Q1-4,SW1-2,TP1-7,TP_3.3V1,U1-17,Y1-2,H1-6",
     "variants": []
   },
   "sheets": [

@@ -1120,4 +1120,16 @@
 			)
 		)
 	)
-)
+
+	(text "mika-Friendly Description: These are the antenna connectors on the board edge\nRF goes in and out through them to the modems"
+		(exclude_from_sim no)
+		(at 92 104.8 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 0 132 255 1)
+			)
+			(justify left top)
+		)
+		(uuid "28d7c63d-8fff-469b-8382-8f00da19de09")
+	))

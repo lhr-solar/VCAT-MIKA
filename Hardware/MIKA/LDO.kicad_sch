@@ -2283,4 +2283,16 @@
 			)
 		)
 	)
-)
+
+	(text "mika-Friendly Description: High poop to clean 3.3V poop"
+		(exclude_from_sim no)
+		(at 179 166.8 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 0 132 255 1)
+			)
+			(justify left top)
+		)
+		(uuid "01eb043b-fe77-4c78-a2f6-31d02417a6ff")
+	))

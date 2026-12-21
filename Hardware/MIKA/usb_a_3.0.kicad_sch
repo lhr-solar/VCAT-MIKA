@@ -2673,7 +2673,7 @@
 	)
 	(text "Ilim: ~900mA"
 		(exclude_from_sim no)
-		(at 69.85 50.8 0)
+		(at 64.77 49.53 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2720,13 +2720,25 @@
 		(uuid "986f7c83-176d-4086-b61a-a2a0b8279630")
 	)
 	(junction
-		(at 44.45 34.29)
+		(at 66.04 111.76)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "0c527224-dd53-4f32-9bd1-2dc2c8bdb4d8")
+	)
+	(junction
+		(at 66.04 106.68)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "13474d45-2d5c-47e5-bbca-c4e1bde38cf0")
+	)
+	(junction
+		(at 39.37 33.02)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "1f4316e5-3548-487e-b82c-1c6d135f85c4")
 	)
 	(junction
-		(at 77.47 34.29)
+		(at 72.39 33.02)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "3eee136b-e05f-474e-a38d-f2a7a4fd46bf")
@@ -2736,6 +2748,18 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "4118a7ad-9d29-4ad6-a78c-630550106f33")
+	)
+	(junction
+		(at 40.64 74.93)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "412e822e-3f55-4df0-8f50-4f0cdcc87bf2")
+	)
+	(junction
+		(at 40.64 80.01)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "418488e4-604e-44e5-8466-768305491d46")
 	)
 	(junction
 		(at 134.62 29.21)
@@ -2756,6 +2780,12 @@
 		(uuid "870349bf-c73b-4212-957e-68fff2f081f5")
 	)
 	(junction
+		(at 66.04 74.93)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "8b0a8982-5023-4902-b060-64f3792db13d")
+	)
+	(junction
 		(at 146.05 29.21)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2768,13 +2798,19 @@
 		(uuid "e1fcae5e-8652-4568-b92e-96b723e36d4f")
 	)
 	(junction
-		(at 41.91 34.29)
+		(at 36.83 33.02)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "e936284d-f38a-425c-b9f7-f655d5966808")
 	)
 	(junction
-		(at 77.47 52.07)
+		(at 66.04 80.01)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "f1b54f9c-62ed-4175-b709-48f2ed4a68f7")
+	)
+	(junction
+		(at 72.39 50.8)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "f50c4e62-e229-4aee-aa5e-ec741c509944")
@@ -2853,7 +2889,7 @@
 	)
 	(wire
 		(pts
-			(xy 44.45 34.29) (xy 45.72 33.02)
+			(xy 39.37 33.02) (xy 40.64 31.75)
 		)
 		(stroke
 			(width 0)
@@ -2863,7 +2899,7 @@
 	)
 	(wire
 		(pts
-			(xy 39.37 34.29) (xy 41.91 34.29)
+			(xy 34.29 33.02) (xy 36.83 33.02)
 		)
 		(stroke
 			(width 0)
@@ -2883,7 +2919,7 @@
 	)
 	(wire
 		(pts
-			(xy 26.67 74.93) (xy 40.64 74.93)
+			(xy 80.01 74.93) (xy 66.04 74.93)
 		)
 		(stroke
 			(width 0)
@@ -2923,7 +2959,17 @@
 	)
 	(wire
 		(pts
-			(xy 80.01 80.01) (xy 66.04 80.01)
+			(xy 66.04 111.76) (xy 66.04 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "127bb5f8-187f-4ef1-8af0-621f544306d0")
+	)
+	(wire
+		(pts
+			(xy 25.4 74.93) (xy 40.64 74.93)
 		)
 		(stroke
 			(width 0)
@@ -2943,7 +2989,7 @@
 	)
 	(wire
 		(pts
-			(xy 76.2 38.1) (xy 77.47 39.37)
+			(xy 71.12 36.83) (xy 72.39 38.1)
 		)
 		(stroke
 			(width 0)
@@ -2993,7 +3039,7 @@
 	)
 	(wire
 		(pts
-			(xy 60.96 50.8) (xy 62.23 52.07)
+			(xy 55.88 49.53) (xy 57.15 50.8)
 		)
 		(stroke
 			(width 0)
@@ -3003,7 +3049,7 @@
 	)
 	(wire
 		(pts
-			(xy 80.01 74.93) (xy 66.04 74.93)
+			(xy 25.4 80.01) (xy 40.64 80.01)
 		)
 		(stroke
 			(width 0)
@@ -3013,7 +3059,7 @@
 	)
 	(wire
 		(pts
-			(xy 66.04 106.68) (xy 80.01 106.68)
+			(xy 66.04 111.76) (xy 80.645 111.76)
 		)
 		(stroke
 			(width 0)
@@ -3033,7 +3079,7 @@
 	)
 	(wire
 		(pts
-			(xy 77.47 34.29) (xy 76.2 35.56)
+			(xy 72.39 33.02) (xy 71.12 34.29)
 		)
 		(stroke
 			(width 0)
@@ -3073,7 +3119,7 @@
 	)
 	(wire
 		(pts
-			(xy 26.67 80.01) (xy 40.64 80.01)
+			(xy 80.01 80.01) (xy 66.04 80.01)
 		)
 		(stroke
 			(width 0)
@@ -3103,13 +3149,23 @@
 	)
 	(wire
 		(pts
-			(xy 87.63 30.48) (xy 86.36 30.48)
+			(xy 82.55 29.21) (xy 81.28 29.21)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "507155ff-7b67-480d-9566-382c13df7857")
+	)
+	(wire
+		(pts
+			(xy 40.64 69.85) (xy 40.64 74.93)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5112fb45-6228-4d01-9f21-c913386c6ef3")
 	)
 	(wire
 		(pts
@@ -3123,7 +3179,7 @@
 	)
 	(wire
 		(pts
-			(xy 77.47 49.53) (xy 77.47 52.07)
+			(xy 72.39 48.26) (xy 72.39 50.8)
 		)
 		(stroke
 			(width 0)
@@ -3163,7 +3219,7 @@
 	)
 	(wire
 		(pts
-			(xy 45.72 35.56) (xy 44.45 34.29)
+			(xy 40.64 34.29) (xy 39.37 33.02)
 		)
 		(stroke
 			(width 0)
@@ -3193,6 +3249,16 @@
 	)
 	(wire
 		(pts
+			(xy 66.04 69.85) (xy 66.04 74.93)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "667ff7bf-0883-4113-9f2b-2c088491bec5")
+	)
+	(wire
+		(pts
 			(xy 134.62 29.21) (xy 134.62 30.48)
 		)
 		(stroke
@@ -3213,7 +3279,17 @@
 	)
 	(wire
 		(pts
-			(xy 77.47 34.29) (xy 87.63 34.29)
+			(xy 66.04 80.01) (xy 66.04 85.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "78020ff3-d207-41c0-a838-545253ad9386")
+	)
+	(wire
+		(pts
+			(xy 72.39 33.02) (xy 82.55 33.02)
 		)
 		(stroke
 			(width 0)
@@ -3233,7 +3309,7 @@
 	)
 	(wire
 		(pts
-			(xy 44.45 45.72) (xy 44.45 39.37)
+			(xy 39.37 44.45) (xy 39.37 38.1)
 		)
 		(stroke
 			(width 0)
@@ -3243,7 +3319,7 @@
 	)
 	(wire
 		(pts
-			(xy 43.18 46.99) (xy 44.45 45.72)
+			(xy 38.1 45.72) (xy 39.37 44.45)
 		)
 		(stroke
 			(width 0)
@@ -3263,7 +3339,17 @@
 	)
 	(wire
 		(pts
-			(xy 96.52 30.48) (xy 95.25 30.48)
+			(xy 66.04 101.6) (xy 66.04 106.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "98848a88-d111-4d3d-9a33-9ed52c57787c")
+	)
+	(wire
+		(pts
+			(xy 91.44 29.21) (xy 90.17 29.21)
 		)
 		(stroke
 			(width 0)
@@ -3303,7 +3389,17 @@
 	)
 	(wire
 		(pts
-			(xy 77.47 39.37) (xy 77.47 41.91)
+			(xy 40.64 80.01) (xy 40.64 85.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "af8041e6-45b8-43bd-841f-f56e68e10074")
+	)
+	(wire
+		(pts
+			(xy 72.39 38.1) (xy 72.39 40.64)
 		)
 		(stroke
 			(width 0)
@@ -3323,7 +3419,7 @@
 	)
 	(wire
 		(pts
-			(xy 76.2 30.48) (xy 78.74 30.48)
+			(xy 71.12 29.21) (xy 73.66 29.21)
 		)
 		(stroke
 			(width 0)
@@ -3333,7 +3429,7 @@
 	)
 	(wire
 		(pts
-			(xy 76.2 33.02) (xy 77.47 34.29)
+			(xy 71.12 31.75) (xy 72.39 33.02)
 		)
 		(stroke
 			(width 0)
@@ -3343,7 +3439,7 @@
 	)
 	(wire
 		(pts
-			(xy 38.1 30.48) (xy 45.72 30.48)
+			(xy 33.02 29.21) (xy 40.64 29.21)
 		)
 		(stroke
 			(width 0)
@@ -3353,7 +3449,7 @@
 	)
 	(wire
 		(pts
-			(xy 41.91 34.29) (xy 44.45 34.29)
+			(xy 36.83 33.02) (xy 39.37 33.02)
 		)
 		(stroke
 			(width 0)
@@ -3373,7 +3469,7 @@
 	)
 	(wire
 		(pts
-			(xy 62.23 52.07) (xy 77.47 52.07)
+			(xy 57.15 50.8) (xy 72.39 50.8)
 		)
 		(stroke
 			(width 0)
@@ -3403,7 +3499,7 @@
 	)
 	(wire
 		(pts
-			(xy 66.04 111.76) (xy 80.01 111.76)
+			(xy 66.04 106.68) (xy 80.645 106.68)
 		)
 		(stroke
 			(width 0)
@@ -3413,7 +3509,7 @@
 	)
 	(wire
 		(pts
-			(xy 77.47 52.07) (xy 78.74 52.07)
+			(xy 72.39 50.8) (xy 73.66 50.8)
 		)
 		(stroke
 			(width 0)
@@ -3453,7 +3549,7 @@
 	)
 	(wire
 		(pts
-			(xy 39.37 43.18) (xy 40.64 43.18)
+			(xy 34.29 41.91) (xy 35.56 41.91)
 		)
 		(stroke
 			(width 0)
@@ -3463,7 +3559,7 @@
 	)
 	(wire
 		(pts
-			(xy 40.64 43.18) (xy 41.91 41.91)
+			(xy 35.56 41.91) (xy 36.83 40.64)
 		)
 		(stroke
 			(width 0)
@@ -3503,7 +3599,7 @@
 	)
 	(wire
 		(pts
-			(xy 44.45 39.37) (xy 45.72 38.1)
+			(xy 39.37 38.1) (xy 40.64 36.83)
 		)
 		(stroke
 			(width 0)
@@ -4979,7 +5075,7 @@
 		(uuid "2816984a-25c8-44ce-9093-c7a460781be2")
 	)
 	(label "USB3-0-TX_P"
-		(at 80.01 106.68 180)
+		(at 80.645 111.76 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5012,7 +5108,7 @@
 		(uuid "6051eb06-26ba-416a-ba4a-255aea548904")
 	)
 	(label "+5V_USBA"
-		(at 87.63 34.29 180)
+		(at 82.55 33.02 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5022,18 +5118,7 @@
 		(uuid "7c1c07aa-6ef6-4ca8-bdcf-a6c19332a053")
 	)
 	(label "USB3-0-D_P"
-		(at 26.67 74.93 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-				(thickness 0.1588)
-			)
-			(justify left bottom)
-		)
-		(uuid "84edbb8e-2a5c-4791-95a3-eee17bf3a717")
-	)
-	(label "USB3-0-RX_N"
-		(at 80.01 80.01 180)
+		(at 80.01 74.93 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5041,10 +5126,21 @@
 			)
 			(justify right bottom)
 		)
+		(uuid "84edbb8e-2a5c-4791-95a3-eee17bf3a717")
+	)
+	(label "USB3-0-RX_N"
+		(at 25.4 74.93 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.1588)
+			)
+			(justify left bottom)
+		)
 		(uuid "9c453365-503b-4b7d-b38b-18461ab15f50")
 	)
 	(label "USB3-0-TX_N"
-		(at 80.01 111.76 180)
+		(at 80.645 106.68 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5076,13 +5172,13 @@
 		(uuid "bd379f74-e607-4a3d-9eb2-1fb3c362ec4f")
 	)
 	(label "USB3-0-D_N"
-		(at 26.67 80.01 0)
+		(at 80.01 80.01 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 				(thickness 0.1588)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
 		(uuid "d2637a4e-5286-4b0a-b35f-640b8f9ed389")
 	)
@@ -5098,13 +5194,13 @@
 		(uuid "eee58190-6776-4989-a80c-6eb54f34d882")
 	)
 	(label "USB3-0-RX_P"
-		(at 80.01 74.93 180)
+		(at 25.4 80.01 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 				(thickness 0.1588)
 			)
-			(justify right bottom)
+			(justify left bottom)
 		)
 		(uuid "f86d5c3f-a2ba-41d2-a2cd-955b0513af62")
 	)
@@ -5121,7 +5217,7 @@
 	)
 	(hierarchical_label "GND"
 		(shape bidirectional)
-		(at 38.1 30.48 180)
+		(at 33.02 29.21 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5154,7 +5250,7 @@
 	)
 	(hierarchical_label "+5V"
 		(shape input)
-		(at 39.37 34.29 180)
+		(at 34.29 33.02 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5165,7 +5261,7 @@
 	)
 	(hierarchical_label "GND"
 		(shape bidirectional)
-		(at 78.74 52.07 0)
+		(at 73.66 50.8 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5176,7 +5272,7 @@
 	)
 	(hierarchical_label "GND"
 		(shape bidirectional)
-		(at 39.37 43.18 180)
+		(at 34.29 41.91 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5198,7 +5294,7 @@
 	)
 	(hierarchical_label "+5V"
 		(shape input)
-		(at 96.52 30.48 0)
+		(at 91.44 29.21 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5234,7 +5330,7 @@
 	)
 	(hierarchical_label "PWR_EN"
 		(shape input)
-		(at 43.18 46.99 180)
+		(at 38.1 45.72 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5496,7 +5592,7 @@
 	)
 	(symbol
 		(lib_id "TPS2557QDRBTQ1:TPS2557QDRBTQ1")
-		(at 45.72 30.48 0)
+		(at 40.64 29.21 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5507,7 +5603,7 @@
 		(fields_autoplaced yes)
 		(uuid "2bc2fc6c-9185-412a-aae7-c3a35d246838")
 		(property "Reference" "IC7"
-			(at 60.96 22.86 0)
+			(at 55.88 21.59 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5517,7 +5613,7 @@
 			)
 		)
 		(property "Value" "TPS2557QDRBRQ1"
-			(at 60.96 25.4 0)
+			(at 55.88 24.13 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5527,7 +5623,7 @@
 			)
 		)
 		(property "Footprint" "TPS2557QDRBTQ1:TPS2557QDRBTQ1"
-			(at 72.39 125.4 0)
+			(at 67.31 124.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5539,7 +5635,7 @@
 			)
 		)
 		(property "Datasheet" "http://www.ti.com/lit/gpn/TPS2557-Q1"
-			(at 72.39 225.4 0)
+			(at 67.31 224.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5551,7 +5647,7 @@
 			)
 		)
 		(property "Description" "TI TPS2557-Q1 5A current-limited power switch, SON-8"
-			(at 45.72 30.48 0)
+			(at 40.64 29.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5562,7 +5658,7 @@
 			)
 		)
 		(property "Height" "1"
-			(at 72.39 425.4 0)
+			(at 67.31 424.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5574,7 +5670,7 @@
 			)
 		)
 		(property "Mouser Part Number" "595-TPS2557QDRBRQ1"
-			(at 72.39 525.4 0)
+			(at 67.31 524.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5586,7 +5682,7 @@
 			)
 		)
 		(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/Texas-Instruments/TPS2557QDRBTQ1?qs=p08Uhw9w2Fw0wOCSMpspZQ%3D%3D"
-			(at 72.39 625.4 0)
+			(at 67.31 624.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5598,7 +5694,7 @@
 			)
 		)
 		(property "Manufacturer_Name" "Texas Instruments"
-			(at 72.39 725.4 0)
+			(at 67.31 724.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5610,7 +5706,7 @@
 			)
 		)
 		(property "Manufacturer_Part_Number" "TPS2557QDRBTQ1"
-			(at 72.39 825.4 0)
+			(at 67.31 824.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5622,7 +5718,7 @@
 			)
 		)
 		(property "P/N" "TPS2557QDRBRQ1"
-			(at 45.72 30.48 0)
+			(at 40.64 29.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5633,7 +5729,7 @@
 			)
 		)
 		(property "LCSC P/N" "C2150199"
-			(at 45.72 30.48 0)
+			(at 40.64 29.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5681,7 +5777,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 77.47 45.72 0)
+		(at 72.39 44.45 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5691,7 +5787,7 @@
 		(dnp no)
 		(uuid "387c475a-208e-4c3f-8a9e-28415912599f")
 		(property "Reference" "R41"
-			(at 73.025 41.91 0)
+			(at 67.945 40.64 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5702,7 +5798,7 @@
 			)
 		)
 		(property "Value" "100k"
-			(at 77.47 48.26 90)
+			(at 72.39 46.99 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5713,7 +5809,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
-			(at 75.692 45.72 90)
+			(at 70.612 44.45 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5724,7 +5820,7 @@
 			)
 		)
 		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8579706350726930432"
-			(at 77.47 45.72 0)
+			(at 72.39 44.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5735,7 +5831,7 @@
 			)
 		)
 		(property "Description" "100k Ohm ±1% 0603 resistor"
-			(at 77.47 45.72 0)
+			(at 72.39 44.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5746,7 +5842,7 @@
 			)
 		)
 		(property "P/N" "0603WAF1003T5E"
-			(at 77.47 45.72 0)
+			(at 72.39 44.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5757,7 +5853,7 @@
 			)
 		)
 		(property "LCSC P/N" "C25803"
-			(at 77.47 45.72 0)
+			(at 72.39 44.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5913,7 +6009,7 @@
 	)
 	(symbol
 		(lib_id "Device:LED")
-		(at 82.55 30.48 0)
+		(at 77.47 29.21 0)
 		(mirror x)
 		(unit 1)
 		(body_style 1)
@@ -5924,7 +6020,7 @@
 		(dnp no)
 		(uuid "4f2bcd0b-ec88-456e-afd4-2cfd42064132")
 		(property "Reference" "D21"
-			(at 83.82 27.94 0)
+			(at 78.74 26.67 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5935,7 +6031,7 @@
 			)
 		)
 		(property "Value" "LED"
-			(at 85.09 27.94 0)
+			(at 80.01 26.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5947,7 +6043,7 @@
 			)
 		)
 		(property "Footprint" "LED_SMD:LED_0603_1608Metric_Pad1.05x0.95mm_HandSolder"
-			(at 82.55 30.48 0)
+			(at 77.47 29.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5958,7 +6054,7 @@
 			)
 		)
 		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8588900540055236608"
-			(at 82.55 30.48 0)
+			(at 77.47 29.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5969,7 +6065,7 @@
 			)
 		)
 		(property "Description" "Red LED 0603"
-			(at 82.55 30.48 0)
+			(at 77.47 29.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5980,7 +6076,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
-			(at 82.55 30.48 0)
+			(at 77.47 29.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5991,7 +6087,7 @@
 			)
 		)
 		(property "P/N" "LTST-C193KRKT-5A"
-			(at 82.55 30.48 0)
+			(at 77.47 29.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6002,7 +6098,7 @@
 			)
 		)
 		(property "LCSC P/N" "C157741"
-			(at 82.55 30.48 0)
+			(at 77.47 29.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6130,7 +6226,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 41.91 38.1 180)
+		(at 36.83 36.83 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6140,7 +6236,7 @@
 		(dnp no)
 		(uuid "afc89f66-de92-4164-8ffb-69fe29f547c5")
 		(property "Reference" "C39"
-			(at 40.005 36.195 0)
+			(at 34.925 34.925 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6150,7 +6246,7 @@
 			)
 		)
 		(property "Value" "0.1u"
-			(at 39.37 40.64 0)
+			(at 34.29 39.37 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6160,7 +6256,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
-			(at 40.9448 34.29 0)
+			(at 35.8648 33.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6171,7 +6267,7 @@
 			)
 		)
 		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8586177280427642880"
-			(at 41.91 38.1 0)
+			(at 36.83 36.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6182,7 +6278,7 @@
 			)
 		)
 		(property "Description" "0.1uF 50V X7R 0603 MLCC"
-			(at 41.91 38.1 0)
+			(at 36.83 36.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6193,7 +6289,7 @@
 			)
 		)
 		(property "P/N" "CL10B104KB8NNNC"
-			(at 41.91 38.1 0)
+			(at 36.83 36.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6204,7 +6300,7 @@
 			)
 		)
 		(property "LCSC P/N" "C1591"
-			(at 41.91 38.1 0)
+			(at 36.83 36.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6570,7 +6666,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 91.44 30.48 270)
+		(at 86.36 29.21 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6580,7 +6676,7 @@
 		(dnp no)
 		(uuid "e6e7520a-591a-43c5-a0b1-c49ebdb70439")
 		(property "Reference" "R42"
-			(at 91.44 27.94 90)
+			(at 86.36 26.67 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6590,7 +6686,7 @@
 			)
 		)
 		(property "Value" "2k"
-			(at 91.44 30.48 90)
+			(at 86.36 29.21 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6600,7 +6696,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
-			(at 91.44 28.702 90)
+			(at 86.36 27.432 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6611,7 +6707,7 @@
 			)
 		)
 		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8579706189568917504"
-			(at 91.44 30.48 0)
+			(at 86.36 29.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6622,7 +6718,7 @@
 			)
 		)
 		(property "Description" "2k Ohm ±1% 0603 resistor"
-			(at 91.44 30.48 0)
+			(at 86.36 29.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6633,7 +6729,7 @@
 			)
 		)
 		(property "P/N" "0603WAF2001T5E"
-			(at 91.44 30.48 0)
+			(at 86.36 29.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6644,7 +6740,7 @@
 			)
 		)
 		(property "LCSC P/N" "C22975"
-			(at 91.44 30.48 0)
+			(at 86.36 29.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6773,4 +6869,16 @@
 			)
 		)
 	)
-)
+
+	(text "mika-Friendly Description: This is a USB-A 3.0 port for plugging in USB devices\nIt carries high speed poop with ESD protection and a current-limit switch on the 5V poop"
+		(exclude_from_sim no)
+		(at 92 104.8 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 0 132 255 1)
+			)
+			(justify left top)
+		)
+		(uuid "2c2f1941-2ac7-4e12-a4f4-d3432bff777c")
+	))

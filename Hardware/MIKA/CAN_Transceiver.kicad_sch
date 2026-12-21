@@ -34771,4 +34771,16 @@
 			)
 		)
 	)
-)
+
+	(text "mika-Friendly Description: Puts CAN-poop on the car bus"
+		(exclude_from_sim no)
+		(at 179 166.8 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 0 132 255 1)
+			)
+			(justify left top)
+		)
+		(uuid "2b3e9eae-9fe7-4476-b9c3-851b8dfdf6d4")
+	))

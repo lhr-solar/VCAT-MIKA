@@ -7276,4 +7276,16 @@
 			)
 		)
 	)
-)
+
+	(text "mika-Friendly Description: Keeps bad poop out of MIKA"
+		(exclude_from_sim no)
+		(at 92 104.8 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 0 132 255 1)
+			)
+			(justify left top)
+		)
+		(uuid "dec50f7e-5a9c-477d-b20d-afd2b9219ee8")
+	))

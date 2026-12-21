@@ -7341,7 +7341,7 @@
 			)
 		)
 		(property "Value" "SMBJ15CA"
-			(at 109.855 128.27 0)
+			(at 106.045 129.54 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects

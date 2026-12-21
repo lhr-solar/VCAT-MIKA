@@ -9135,4 +9135,16 @@
 			)
 		)
 	)
-)
+
+	(text "mika-Friendly Description: High 12V poop to 5V poop"
+		(exclude_from_sim no)
+		(at 179 166.8 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 0 132 255 1)
+			)
+			(justify left top)
+		)
+		(uuid "46272b4c-5ec2-4380-9fb9-55bfb8e51494")
+	))

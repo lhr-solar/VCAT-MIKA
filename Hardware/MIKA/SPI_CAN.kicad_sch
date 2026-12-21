@@ -2607,4 +2607,16 @@
 			)
 		)
 	)
-)
+
+	(text "mika-Friendly Description: This holds two SPI-to-CAN chips that let the CM5 send and get\nCAN-poop\nOne handles TelemCAN-poop and the other handles CarCAN-poop"
+		(exclude_from_sim no)
+		(at 92 104.8 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 0 132 255 1)
+			)
+			(justify left top)
+		)
+		(uuid "785edc80-174c-4a69-bc8c-14e5c09de244")
+	))

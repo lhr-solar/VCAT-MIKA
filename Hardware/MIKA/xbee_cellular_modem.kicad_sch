@@ -1190,7 +1190,7 @@
 		(uuid "148b6e7b-3e70-4dfa-9153-eee9faf6d2c2")
 	)
 	(no_connect
-		(at 34.29 62.23)
+		(at 34.29 60.96)
 		(uuid "1a3a429f-cb5c-4baf-8e16-e04f9549908f")
 	)
 	(no_connect
@@ -1202,16 +1202,12 @@
 		(uuid "4d410f90-54f6-47a5-8e87-b4b5cdbda289")
 	)
 	(no_connect
-		(at 34.29 64.77)
+		(at 34.29 63.5)
 		(uuid "5a9a7cdb-033b-41b6-89e9-ae4a9a909065")
 	)
 	(no_connect
 		(at 76.2 73.66)
 		(uuid "626d25e1-73f7-412c-a2a0-1a451e079a8c")
-	)
-	(no_connect
-		(at 34.29 59.69)
-		(uuid "6fa53ad2-c21f-4f36-99eb-c2241f87df2d")
 	)
 	(no_connect
 		(at 139.7 76.2)
@@ -1459,7 +1455,7 @@
 	)
 	(wire
 		(pts
-			(xy 34.29 64.77) (xy 35.56 64.77)
+			(xy 34.29 63.5) (xy 35.56 63.5)
 		)
 		(stroke
 			(width 0)
@@ -1749,7 +1745,7 @@
 	)
 	(wire
 		(pts
-			(xy 34.29 62.23) (xy 35.56 62.23)
+			(xy 34.29 60.96) (xy 35.56 60.96)
 		)
 		(stroke
 			(width 0)
@@ -1816,16 +1812,6 @@
 			(type default)
 		)
 		(uuid "e6371f7d-5025-4f63-9d21-995ad537a7e8")
-	)
-	(wire
-		(pts
-			(xy 34.29 59.69) (xy 35.56 59.69)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e9c1160d-7456-4b3e-85c9-98faf63e2e6e")
 	)
 	(wire
 		(pts
@@ -3046,7 +3032,7 @@
 		(dnp no)
 		(uuid "e448f6d0-7103-4c7e-abc6-3414659a0447")
 		(property "Reference" "C112"
-			(at 45.085 43.18 0)
+			(at 35.56 43.18 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3057,7 +3043,7 @@
 			)
 		)
 		(property "Value" "47u"
-			(at 45.085 45.72 0)
+			(at 36.83 45.72 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3199,7 +3185,7 @@
 			)
 		)
 		(pin "CC1" bidirectional
-			(at 35.56 64.77 180)
+			(at 35.56 63.5 180)
 			(uuid "c9f74c17-bcb7-4722-a7ec-ab8c5e848812")
 			(effects
 				(font
@@ -3209,7 +3195,7 @@
 			)
 		)
 		(pin "CC2" bidirectional
-			(at 35.56 62.23 180)
+			(at 35.56 60.96 180)
 			(uuid "c5a9e165-a968-4c28-94a0-8a2d40cfebed")
 			(effects
 				(font
@@ -3226,16 +3212,6 @@
 					(size 1.27 1.27)
 				)
 				(justify right)
-			)
-		)
-		(pin "USB_5V" output
-			(at 35.56 59.69 180)
-			(uuid "7544fae6-702a-46bd-8d03-23936e35865f")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
 			)
 		)
 		(pin "USB_D+" bidirectional
@@ -3266,4 +3242,16 @@
 			)
 		)
 	)
-)
+
+	(text "mika-Friendly Description: This is the XBee radio that sends data-poop over cell towers\nand has GPS\nIt gets its own USB-C port so you can talk to it directly"
+		(exclude_from_sim no)
+		(at 92 104.8 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 0 132 255 1)
+			)
+			(justify left top)
+		)
+		(uuid "19faa763-ac2c-4c76-9345-c6d91f43c9b6")
+	))

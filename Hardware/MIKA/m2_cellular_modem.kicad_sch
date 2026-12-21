@@ -3323,7 +3323,7 @@
 		(uuid "0a5a3313-7493-4d00-b256-1356cc098b07")
 	)
 	(no_connect
-		(at 36.83 72.39)
+		(at 37.465 70.485)
 		(uuid "1909a9de-da50-4a00-a485-29bf597e43d8")
 	)
 	(no_connect
@@ -3343,7 +3343,7 @@
 		(uuid "44f5e8ef-10ec-4279-9b66-9cf2bd8292dc")
 	)
 	(no_connect
-		(at 36.83 76.2)
+		(at 37.465 74.295)
 		(uuid "578fdbdf-2162-4d5b-bf38-9919dd864d38")
 	)
 	(no_connect
@@ -3369,10 +3369,6 @@
 	(no_connect
 		(at 128.27 52.07)
 		(uuid "9095aeba-8abd-47c7-98b9-5e76c25da605")
-	)
-	(no_connect
-		(at 36.83 68.58)
-		(uuid "92158c03-303c-42e6-8343-fdfa6e126fc6")
 	)
 	(no_connect
 		(at 128.27 67.31)
@@ -4040,7 +4036,7 @@
 	)
 	(wire
 		(pts
-			(xy 36.83 72.39) (xy 38.1 72.39)
+			(xy 37.465 70.485) (xy 38.1 70.485)
 		)
 		(stroke
 			(width 0)
@@ -4110,7 +4106,7 @@
 	)
 	(wire
 		(pts
-			(xy 36.83 76.2) (xy 38.1 76.2)
+			(xy 37.465 74.295) (xy 38.1 74.295)
 		)
 		(stroke
 			(width 0)
@@ -5077,16 +5073,6 @@
 			(type default)
 		)
 		(uuid "e229964e-1fa6-4a58-80cc-e66472b3cbf8")
-	)
-	(wire
-		(pts
-			(xy 36.83 68.58) (xy 38.1 68.58)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e456fff4-5b99-4470-ae5d-678889915c33")
 	)
 	(wire
 		(pts
@@ -9011,7 +8997,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Button_Switch_SMD:SW_SPST_PTS810"
+		(property "Footprint" "Button_Switch_SMD:SW_Push_1P1T_NO_CK_KSC6xxJ"
 			(at 40.64 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -9022,7 +9008,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://tech.alpsalpine.com/e/products/detail/SKRPACE010/"
+		(property "Datasheet" "https://www.littelfuse.com/assetdocs/littelfuse-ck-tactile-ksc2-series-datasheet?assetguid=b361b219-03b0-4b9b-a135-817f5f3816b0"
 			(at 40.64 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -9033,7 +9019,7 @@
 				)
 			)
 		)
-		(property "Description" "Alps SKRP 4.2x3.2mm SMD tactile switch, 2.6N, 50k cycles (PTS810 footprint-compatible)"
+		(property "Description" "C&K KSC2 sealed IP67 tactile switch, 6.2x6.2mm, 3.5mm soft round actuator, 2N, J-lead SMD"
 			(at 45.72 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -9044,7 +9030,7 @@
 				)
 			)
 		)
-		(property "P/N" "SKRPACE010"
+		(property "P/N" "KSC221J LFS"
 			(at 45.72 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -9055,7 +9041,18 @@
 				)
 			)
 		)
-		(property "LCSC P/N" "C139797"
+		(property "LCSC P/N" "C221726"
+			(at 45.72 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser Price/Stock" "https://www.mouser.com/c/?q=KSC221J%20LFS"
 			(at 45.72 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -11100,7 +11097,7 @@
 			)
 		)
 		(pin "CC1" bidirectional
-			(at 38.1 72.39 180)
+			(at 38.1 70.485 180)
 			(uuid "9f8ceb34-1222-45c7-a04e-e533e61aaa5f")
 			(effects
 				(font
@@ -11110,7 +11107,7 @@
 			)
 		)
 		(pin "CC2" bidirectional
-			(at 38.1 76.2 180)
+			(at 38.1 74.295 180)
 			(uuid "83dd9220-0848-44f3-bb10-8c723d144cc6")
 			(effects
 				(font
@@ -11127,16 +11124,6 @@
 					(size 1.27 1.27)
 				)
 				(justify right)
-			)
-		)
-		(pin "USB_5V" output
-			(at 38.1 68.58 180)
-			(uuid "9d91538d-3eda-44af-a49a-8441a19e28df")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
 			)
 		)
 		(pin "USB_D+" bidirectional
@@ -11167,4 +11154,16 @@
 			)
 		)
 	)
-)
+
+	(text "mika-Friendly Description: This is the M.2 slot for the Quectel 5G cell modem and its\nSIM card\nIt talks to the CM5 with high speed poop and has lots of decoupling caps to keep its\npoop steady"
+		(exclude_from_sim no)
+		(at 302 253.8 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 0 132 255 1)
+			)
+			(justify left top)
+		)
+		(uuid "ab683195-1eab-4a78-ae9d-ea126ec31139")
+	))

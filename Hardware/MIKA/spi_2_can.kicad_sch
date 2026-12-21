@@ -6269,4 +6269,16 @@
 			)
 		)
 	)
-)
+
+	(text "mika-Friendly Description: This chip turns the CM5's SPI data-poop into CAN-poop\nIt has its own crystal clock and a CAN transceiver to reach the car's CAN bus"
+		(exclude_from_sim no)
+		(at 92 104.8 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 0 132 255 1)
+			)
+			(justify left top)
+		)
+		(uuid "6f437531-1866-421a-a082-5bcf597489ee")
+	))

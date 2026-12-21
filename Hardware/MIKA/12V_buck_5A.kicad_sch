@@ -7529,4 +7529,16 @@
 			)
 		)
 	)
-)
+
+	(text "mika-Friendly Description: This turns high 12V poop into low 5V poop\nIt can push up to 5A of poop to the CM5 and the rest of the board"
+		(exclude_from_sim no)
+		(at 92 104.8 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 0 132 255 1)
+			)
+			(justify left top)
+		)
+		(uuid "1d1dbadb-210b-49d8-97e3-e55051df7893")
+	))
