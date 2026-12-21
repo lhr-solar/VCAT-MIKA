@@ -65225,15 +65225,15 @@
 			(uuid "92de610b-0765-44d1-8922-e95400da2649")
 		)
 		(embedded_fonts no)
-		(model "kicad-embed://SMAF4749A-TP - Document.step"
+		(model "${KICAD10_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-128.step"
 			(offset
-				(xyz -1.9 -1.41 4.35)
+				(xyz 0 0 0)
 			)
 			(scale
-				(xyz 0.007 0.007 0.007)
+				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz -0 -0 -0)
+				(xyz 0 0 0)
 			)
 		)
 	)
