@@ -1,0 +1,18 @@
+(version 1)
+
+# Diff pairs may come within 0.1 mm of pads so they can fan out of fine-pitch parts
+# (CM5 0.4 mm connector, 0.5 mm ESD arrays, M.2, HDMI). JLCPCB 6-layer min spacing is 0.09 mm.
+(rule "DP fanout to pads"
+  (condition "(A.hasNetclass('DIFF_100') || A.hasNetclass('DIFF_90') || A.hasNetclass('DIFF_85')) && B.Type == 'Pad'")
+  (constraint clearance (min 0.1)))
+
+# Inside fine-pitch connector courtyards, allow 0.1 mm clearance for every net.
+(rule "Fine-pitch connector fanout"
+  (condition "A.intersectsCourtyard('Module1') || A.intersectsCourtyard('J12') || A.intersectsCourtyard('J9')")
+  (constraint clearance (min 0.1)))
+
+# Keep the coupled gap on target; short uncoupled stubs at pads are fine.
+(rule "DP gap"
+  (condition "A.hasNetclass('DIFF_100') || A.hasNetclass('DIFF_90') || A.hasNetclass('DIFF_85')")
+  (constraint diff_pair_gap (min 0.13) (opt 0.15) (max 0.2))
+  (constraint diff_pair_uncoupled (max 3mm)))
